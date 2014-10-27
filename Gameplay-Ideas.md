@@ -13,15 +13,23 @@ UG is a two-dimensional, top-down, non-linear, action-adventure game with gamepl
 
 Players will be on an epic quest exploring a vast world doing things like: killing monsters for loot, doing quests for npcs, and exploring dungeons to kill the twelve monsters that have been plaguing humanity for eons.
 
+# Setting
+
+I think the setting should feel a bit like a zelda game. I like the bright color-schemes in ALttP and Minish Cap; although more mature--mature like Shadow of the Colosuss and Majora's Mask, not like Final Fantasy or any other JRPGs.
+
+The general technology is inspired by a lot early-to-mid 19th century technology. Lots of muzzle loaded guns, arrows, swords, gunpowder, and hookshots!
+
 # Controls
 
 SNES style button set-up: D-Pad, Start, Select, ABXY, and shoulder buttons.
 
-* D-Pad to move
-* Y - Left Hand
-* A - Right Hand
-* B - Boot Ability
-* X - Not sure yet, I was thinking some kinda special. Maybe something based on certain equipment combinations?
+* **D-Pad** - Movement/Menu Nav
+* **Start** - Pause menu/Equipment Screen
+* **Select** - Map
+* **Y** - Left Hand
+* **A** - Right Hand
+* **B** - Boot Ability
+* **X** - Special Ability (Based on currently equipped boots and left/right hands.)
 
 # Items/Weapons
 
@@ -69,3 +77,13 @@ Tap the button to kick enemies away from you.
 ### Swim
 
 You won't drown!
+
+# Multi-Stage Reload Mechanic
+
+The general gun technology is around 1810-1850ish. So we're dealing with crossbows, muzzle-loaded rifles, handguns that are only small enough to shoot giant 1"-1.5" slugs, and blunderbusses that people shoot any kind of debris out of. All these mechanical weapons have something in common: they shoot once and they take a half-hour to reload. Most games avoid these weapons because no player wants to shoot a gun once and spend 10-some seconds being vulnerable reloading--especially if getting interrupted starts the whole process over.
+
+**My goal with this mechanic is to make these guns' reload mechanisms an exhilerating and rewarding part of combat.**
+
+So each mechanical weapon could take up to 10 seconds to reload, but that 10 seconds can be partitioned into multiple stages of smaller increments of time. So if you're in a long battle with a boss or something, instead of not being able to attack or do anything for 10 whole seconds--you just need to duck away for 2.5 seconds 4 times*. Then if a threat does come too near, you can take care of it with your other weapon and start reloading again from the last stage you past. *The stages do not have to--and probably shouldn't--be equal measures.
+
+This should lead to a risk-reward situation. The player balancing between reloading for just a second longer to clear the stage/finish reloading or to abandon it for the time being and take care of those goblins who are looking mighty thirsty at your various orifices.   
