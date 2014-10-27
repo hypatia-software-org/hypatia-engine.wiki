@@ -55,7 +55,7 @@ These are items that are less directly used in combat:
 * **Shovel** (Dig shit up.)
 * **Bombs** (Blow shit up.)
 * **Boomerangs** (Disposable. Only returns to where it was thrown--not the player--when unobstructed. Damages and disapears if it hits an enemy; drops to ground if it hits an obstacle.)
-* **Powder Satchel** (poison, stun, ect. powders that you can toss at enemies)
+* **Spice Sack** (poison, stun, ect. spices that you can toss at enemies)
 * **Ancient Book** (Translates ancient text. Player uses it to get clues in dungeons and other places)
 
 # Boots
@@ -78,21 +78,25 @@ Tap the button to kick enemies away from you.
 
 You won't drown!
 
-# Equipment Proficiency
+# Skills
 
-Instead of tracking any sort of classic stats such as STR, CON, INT, ect. We track the types of weapons the player uses and level up their proficiency with those types of weapons.
+Instead of tracking any sort of classic stats such as STR, CON, INT, ect. We track the types of weapons the player uses and level up their proficiency/skill with those types of weapons.
 
-Each proficiency that the player can lvl-up is a tag used to describe any weapon.
+Each skill that the player can lvl-up is a tag used to describe any weapon.
 
-Example:
-Player has a two-handed claymore with a one-two combo that stabs straight forward, then quick steps forward and does a 180º slash. This claymore would be tagged: Two-Handed, Swords, Melee, Heavy, Stab, Slash. So whenever experience is gained with the claymore, each one of those tags/proficiencies would get a percentage of it.
+**Example:** Player has a two-handed claymore with a one-two combo that stabs straight forward, then quick steps forward and does a 180º slash. This claymore would be tagged with the skills: Two-Handed, Swords, Melee, Heavy, Stab, Slash. So whenever experience is gained with the claymore, each one of those tags/proficiencies would get a percentage of it.
 
-**There are two benefits to this system:**
+**There are three benefits to this system:**
+
 1. Players won't get punished for over-specializing. A player who has spent a dozen hours playing with a two-handed claymore can still be competent with an axe or rapier. This is because they weren't just leveling up "two-handed sword", they were also getting slash, stab, and melee; all of which apply to axes and rapiers.
 
-This allows us to accurately  
+    This creates a system where if a player specializes in one weapon, they become competent in other weapons proportional to how similar it is to the one that PC specialized in. Which mimicks learning a skill IRL--a guitarist is gonna be good a bass guitar, alright at ukelele, but shit at violin or saxaphone. (Which makes me wonder if unused skills should decay... But that's for later on)
 
-## List of Tags
+2. This allows us to accurately track what kind of weapons the player likes which we could use for any number of things, such as what kinds of enemies to spawn or what skills to use to spawn weapons. Which bring me to me to my third benefit.
+
+3. Generating random weapons should be super easy to control. We just put in the rarity, skill-level-req, and what skills the weapon must have; then we let the computer randomly select the other necessary skills and generate the weapon.
+
+## List of Skills
 
 **Weight**
 * Heavy
@@ -132,7 +136,7 @@ This allows us to accurately
 * Lantern
 * Shovel
 * Bomb
-* Powder Sack
+* Spice Sack
 
 
 
