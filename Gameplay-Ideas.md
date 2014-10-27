@@ -41,14 +41,14 @@ Press the button and aim, then release. Usually can kill most normal enemies in 
 
 These are items that are less directly used in combat:
 
-* Hookshot (Pull yourself to walls and heavy enemies; pull light enemies and objects to you)
-* Climbing Stakes (Climb walls. Could also fuck some one's day up.)
-* Lantern (Light your way through dark places. And light shit on fire.)
-* Shovel (Dig shit up.)
-* Bombs (Blow shit up.)
-* Boomerangs (Disposable. Only returns to where it was thrown--not the player--when unobstructed. Damages and disapears if it hits an enemy; drops to ground if it hits an obstacle.)
-* Powder Satchel (poison, stun, ect. powders that you can toss at enemies)
-* Ancient Book (Translates ancient text. Player uses it to get clues in dungeons and other places)
+* **Hookshot** (Pull yourself to walls and heavy enemies; pull light enemies and objects to you)
+* **Climbing Stakes** (Climb walls. Could also fuck some one's day up.)
+* **Lantern** (Light your way through dark places. And light shit on fire.)
+* **Shovel** (Dig shit up.)
+* **Bombs** (Blow shit up.)
+* **Boomerangs** (Disposable. Only returns to where it was thrown--not the player--when unobstructed. Damages and disapears if it hits an enemy; drops to ground if it hits an obstacle.)
+* **Powder Satchel** (poison, stun, ect. powders that you can toss at enemies)
+* **Ancient Book** (Translates ancient text. Player uses it to get clues in dungeons and other places)
 
 # Boots
 
