@@ -78,6 +78,64 @@ Tap the button to kick enemies away from you.
 
 You won't drown!
 
+# Equipment Proficiency
+
+Instead of tracking any sort of classic stats such as STR, CON, INT, ect. We track the types of weapons the player uses and level up their proficiency with those types of weapons.
+
+Each proficiency that the player can lvl-up is a tag used to describe any weapon.
+
+Example:
+Player has a two-handed claymore with a one-two combo that stabs straight forward, then quick steps forward and does a 180º slash. This claymore would be tagged: Two-Handed, Swords, Melee, Heavy, Stab, Slash. So whenever experience is gained with the claymore, each one of those tags/proficiencies would get a percentage of it.
+
+**There are two benefits to this system:**
+1. Players won't get punished for over-specializing. A player who has spent a dozen hours playing with a two-handed claymore can still be competent with an axe or rapier. This is because they weren't just leveling up "two-handed sword", they were also getting slash, stab, and melee; all of which apply to axes and rapiers.
+
+This allows us to accurately  
+
+## List of Tags
+
+**Weight**
+* Heavy
+* Light
+
+**Type**
+* Melee
+* Projectile
+* Other
+* Mechanical
+
+**Damage**
+* Stab
+* Slash
+* Bash
+
+**M-Models**
+* Sword
+* Axe
+* Club
+* Whip
+* Knife
+* Spear
+* Gauntlet
+
+**P-Models**
+* Slingshot
+* Bow
+* Crossbow
+* Handcannon
+* Rifle
+* Blunderbuss
+
+**0-Models**
+* Hookshot
+* Cl. Stakes
+* Lantern
+* Shovel
+* Bomb
+* Powder Sack
+
+
+
 # Multi-Stage Reload Mechanic
 
 The general gun technology is around 1810-1850ish. So we're dealing with crossbows, muzzle-loaded rifles, handguns that are only small enough to shoot giant 1"-1.5" slugs, and blunderbusses that people shoot any kind of debris out of. All these mechanical weapons have something in common: they shoot once and they take a half-hour to reload. Most games avoid these weapons because no player wants to shoot a gun once and spend 10-some seconds being vulnerable reloading--especially if getting interrupted starts the whole process over.
