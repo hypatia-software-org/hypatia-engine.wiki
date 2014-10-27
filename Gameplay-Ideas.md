@@ -43,7 +43,7 @@ Press the button and aim, then release. Moderate-light damage; quick reload.
 
 ### Handcannons, Rifles, Crossbows
 
-Press the button and aim, then release. Usually can kill most normal enemies in one or two shots. Multi-stage reloads--will elaborate on later.
+Press the button and aim, then release. Usually can kill normal enemies in one or two shots. Multi-stage reloads--will elaborate on later.
 
 ### Others
 
@@ -94,7 +94,7 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 
 2. This allows us to accurately track what kind of weapons the player likes which we could use for any number of things, such as what kinds of enemies to spawn or what skills to use to spawn weapons. Which bring me to me to my third benefit.
 
-3. Generating random weapons should be super easy to control. We just put in the rarity, skill-level-req, and what skills the weapon must have; then we let the computer randomly select the other necessary skills and generate the weapon.
+3. Generating random weapons should be super easy to control. We just put in the rarity, skill-level-req, and what skills the weapon must have; then we let the computer randomly select the other necessary skills and generate the weapon. However, due to the nature of the weapons, we are going to have to take some time to set-up individual rules over compatability and skills automatically assigning other skills.
 
 ## List of Skills
 
@@ -138,7 +138,9 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 * Bomb
 * Spice Sack
 
+# Weapon Generation
 
+Coming Soon...
 
 # Multi-Stage Reload Mechanic
 
