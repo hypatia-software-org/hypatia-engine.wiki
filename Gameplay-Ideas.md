@@ -96,24 +96,50 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 
 3. Generating random weapons should be super easy to control. We just put in the rarity, skill-level-req, and what skills the weapon must have; then we let the computer randomly select the other necessary skills and generate the weapon. However, due to the nature of the weapons, we are going to have to take some time to set-up individual rules over compatability and skills automatically assigning other skills.
 
-## List of Skills
 
-**Weight**
+
+# Weapon Generation
+
+
+
+# List of Skills/Tags
+
+* Is not a player skill.
+
+## Modifiers
+
+### Weight
+
 * Heavy
 * Light
 
-**Type**
-* Melee
-* Projectile
-* Other
-* Mechanical
+### Damage
 
-**Damage**
 * Stab
 * Slash
 * Bash
 
-**M-Models**
+### Handedness
+
+* One
+* Both
+
+### Rarity*
+
+* Common
+* Uncommon
+* Rare
+* Mythic
+* Dev-Designed
+
+### Skill Requirement*
+
+* Integer Value
+
+## Models
+
+### Melee
+
 * Sword
 * Axe
 * Club
@@ -122,25 +148,24 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 * Spear
 * Gauntlet
 
-**P-Models**
+### Projectile
+
+* Thrown
 * Slingshot
 * Bow
+**Mechanical**
 * Crossbow
 * Handcannon
 * Rifle
-* Blunderbuss
 
-**0-Models**
+### Special
+
 * Hookshot
 * Cl. Stakes
 * Lantern
 * Shovel
 * Bomb
 * Spice Sack
-
-# Weapon Generation
-
-Coming Soon...
 
 # Multi-Stage Reload Mechanic
 
