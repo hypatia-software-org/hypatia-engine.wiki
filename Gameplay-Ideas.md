@@ -1,15 +1,15 @@
-Welcome to the first rendition of something that may one day resemble a design document! I'm writing this in a bit of a delirium, so right now it's just going to look like some schizophrenically organized gameplay ideas and shit I'm copying and pasting from other things I've written down.
-
-Please edit this so it's not as random.
-Welp, here we go:
-
-
 
 This document is meant to explain all game mechanics found in Untitled Game—henceforth refered to as UG.
 
 # General Overview
 
 UG is a two-dimensional, top-down, non-linear, action-adventure game with gameplay heavily influenced by the 2D Legend of Zelda games and with character stats/item mechanics inspired by the Borderlands franchise.
+
+## High Concept
+
+Help a hero survive against the elements as he searches to destroy 12 legendary monsters that have been plauging mankind for eons.
+
+# Examples of Play
 
 Players will be on an epic quest exploring a vast world doing things like: killing monsters for loot, doing quests for npcs, and exploring dungeons to kill the twelve monsters that have been plaguing humanity for eons.
 
@@ -30,6 +30,7 @@ SNES style button set-up: D-Pad, Start, Select, ABXY, and shoulder buttons.
 * **A** - Right Hand
 * **B** - Boot Ability
 * **X** - Special Ability (Based on currently equipped boots and left/right hands.)
+* **Shoulder Buttons** - One Time Use Items
 
 # Items/Weapons
 
@@ -78,15 +79,13 @@ Tap the button to kick enemies away from you.
 
 You won't drown!
 
-# Skills
+# Skills and Weapons
 
-Instead of tracking any sort of classic stats such as STR, CON, INT, ect. We track the types of weapons the player uses and level up their proficiency/skill with those types of weapons.
-
-Each skill that the player can lvl-up is a tag used to describe any weapon.
+Instead of tracking any sort of classic stats such as STR, CON, INT, ect. We track the types of weapons the player uses and level up their skill with those types of weapons. Each skill that the player can level-up is a tag used to describe part of any weapon.
 
 **Example:** Player has a two-handed claymore with a one-two combo that stabs straight forward, then quick steps forward and does a 180º slash. This claymore would be tagged with the skills: Two-Handed, Swords, Melee, Heavy, Stab, Slash. So whenever experience is gained with the claymore, each one of those tags/proficiencies would get a percentage of it.
 
-**There are three benefits to this system:**
+### Benefits to this System
 
 1. Players won't get punished for over-specializing. A player who has spent a dozen hours playing with a two-handed claymore can still be competent with an axe or rapier. This is because they weren't just leveling up "two-handed sword", they were also getting slash, stab, and melee; all of which apply to axes and rapiers.
 
@@ -96,11 +95,13 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 
 3. Generating random weapons should be super easy to control. We just put in the rarity, skill-level-req, and what skills the weapon must have; then we let the computer randomly select the other necessary skills and generate the weapon. However, due to the nature of the weapons, we are going to have to take some time to set-up individual rules over compatability and skills automatically assigning other skills.
 
-
-
 # Weapon Generation
 
+To generate a weapon, you need to have six tags: a model and a five modifiers. You can have the computer randomly select most of the tags.
 
+### Models
+
+The model-tag is the tag that most affects the gameplay of the generated item. It tells 
 
 # List of Skills/Tags
 
@@ -146,7 +147,7 @@ Each skill that the player can lvl-up is a tag used to describe any weapon.
 * Whip
 * Knife
 * Spear
-* Gauntlet
+* Gauntlet/Fist
 
 ### Projectile
 
