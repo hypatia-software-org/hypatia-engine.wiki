@@ -1,11 +1,10 @@
-
 This document is meant to explain all game mechanics found in Untitled Game—henceforth refered to as UG.
 
 # General Overview
 
 UG is a two-dimensional, top-down, non-linear, action-adventure game with gameplay heavily influenced by the 2D Legend of Zelda games and with character stats/item mechanics inspired by the Borderlands franchise.
 
-## High Concept
+### High Concept
 
 Help a hero survive against the elements as he searches to destroy 12 legendary monsters that have been plauging mankind for eons.
 
@@ -30,7 +29,7 @@ SNES style button set-up: D-Pad, Start, Select, ABXY, and shoulder buttons.
 * **A** - Right Hand
 * **B** - Boot Ability
 * **X** - Special Ability (Based on currently equipped boots and left/right hands.)
-* **Shoulder Buttons** - One Time Use Items
+* **Shoulder Buttons** - Single Use Items
 
 # Items/Weapons
 
