@@ -1,1 +1,1 @@
-Welcome to the untitled-game-engine wiki!
+To get acclimated with the game engine, see [Current Features].
