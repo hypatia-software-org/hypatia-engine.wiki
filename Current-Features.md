@@ -5,11 +5,15 @@ This page will contain a thorough list of features provided through the engine.
 # Entities
 
 * Walking sprites/animations simply use GIFs with naming conventions.
+* Walkabout movement control, e.g., speed
+* Walkabout animation control
 
 # Tile map system
 
 * Layer support (RGBA!)
 * Use graphical tiles and map data to generate map layers
+* Save map to SQLITE database
+* Load map from SQLITE database
 
 # Render
 
