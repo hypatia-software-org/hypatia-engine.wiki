@@ -24,3 +24,4 @@ This page will contain a thorough list of features provided through the engine.
 # Misc.
 
 * Dummy/debug resources
+* Demo (test.py) shows off all features (hopefully)
