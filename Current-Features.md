@@ -10,7 +10,8 @@ This page will contain a thorough list of features provided through the engine.
 # Tile map system
 
 * Layer support (RGBA!)
-* Use graphical tiles and map data to generate map layers
+* Passability
+* TileSwatch class--tile pack standard used in painting layers
 * Tilemap to string
 * String to tilemap
 
@@ -19,6 +20,7 @@ This page will contain a thorough list of features provided through the engine.
 * demo renderer, +render.render()+
 * Viewport class: follows user after user goes off screen; zelda-style
 * convert GIF animations to PygAnim/support for walkabout animations
+* render layers in relation to z-index
 
 # Misc.
 
