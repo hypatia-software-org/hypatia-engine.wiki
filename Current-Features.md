@@ -4,22 +4,21 @@ This page will contain a thorough list of features provided through the engine.
 
 # Entities
 
-* Walking sprites/animations simply use GIFs with naming conventions.
-* Walkabout movement control, e.g., speed
-* Walkabout animation control
+* Walkabout movement and animation control. Walking sprites/animations simply use GIFs with naming conventions. Animation support.
+* HumanPlayer child class for manipulating walkabout data based on human input
 
 # Tile map system
 
 * Layer support (RGBA!)
 * Use graphical tiles and map data to generate map layers
-* Save map to SQLITE database
-* Load map from SQLITE database
+* Tilemap to string
+* String to tilemap
 
 # Render
 
-* Simulation/runtime
-* Viewport, follows user after user goes off screen; zelda-style
-* Draw and dynamically scale fixed viewport size to maximum screen resolution in full screen
+* demo renderer, +render.render()+
+* Viewport class: follows user after user goes off screen; zelda-style
+* convert GIF animations to PygAnim/support for walkabout animations
 
 # Misc.
 
