@@ -1,4 +1,6 @@
-Planned features should go here.
+# effects
+
+ * surface/screen distortions
 
 # Procedural generation
 
