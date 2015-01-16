@@ -1,7 +1,7 @@
 Below are tested installation instructions for the following dependencies:
 
 * Pygame
-* PIL or Pillow
+* PIL (Python 2.7) or Pillow (Python 3.4)
 * Pyganim
 
 # Linuxmint x64
