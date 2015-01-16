@@ -1,1 +1,3 @@
-* [Install Instructions](https://github.com/lillian-lemmer/hypatia/wiki/Installation-Instructions)
+* [[Installation-Instructions]]
+* [[Current-Features]]
+* [[Planned-Features]]
