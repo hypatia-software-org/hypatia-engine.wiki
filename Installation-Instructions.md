@@ -16,11 +16,13 @@ pip install pyganim PIL
 ## Python 3.4
 
 ```
-sudo apt-get install python3-pip python3-dev libsdl1.2-dev libsdl-image1.2-dev\
-     libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-gfx1.2-dev libsdl-net1.2-dev\
-     libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
-     libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev\
-     libsdl-sge-dev libsdl-sound1.2-dev libportmidi-dev libsmpeg-dev
+sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
+     libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev\
+     libsdl-gfx1.2-dev libsdl-net1.2-dev libsdl-image1.2-dev\
+     libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
+     libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
+     libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
+     libportmidi-dev libsmpeg-dev
 sudo pip3 install Image pyganim
 hg clone https://bitbucket.org/pygame/pygame
 cd pygame
