@@ -5,10 +5,7 @@
 # Procedural generation
 
 * walkabout sprite generation from starting character info AND playtime
-* map generation
-
-** rivers
-
+* map generation: flow maps, binary space partitions, etc
 * foe generation, foe behavior generation
 
 # Tile map
