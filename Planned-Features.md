@@ -6,7 +6,9 @@
 
 * walkabout sprite generation from starting character info AND playtime
 * map generation
+
 ** rivers
+
 * foe generation, foe behavior generation
 
 # Tile map
