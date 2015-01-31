@@ -1,5 +1,9 @@
 more examples
 
+screenshots
+
+better default/debug sprites
+
 installer
 
 # algorithms
