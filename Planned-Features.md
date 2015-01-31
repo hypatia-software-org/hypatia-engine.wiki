@@ -1,3 +1,9 @@
+# algorithms
+
+Generic structures for algorithms, i.e.:
+* a*
+* bsp
+
 # effects
 
  * surface/screen distortions
