@@ -1,3 +1,7 @@
+more examples
+
+installer
+
 # algorithms
 
 Generic structures for algorithms, i.e.:
