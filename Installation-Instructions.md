@@ -9,7 +9,8 @@ Below are tested installation instructions for the following dependencies:
 ## Python 2.7
 
 ```
-sudo apt-get install python-pygame python-pip
+sudo apt-get install python-pygame python-pip 
+sudo pip install pyganim Pillow
 ```
 
 # Linuxmint x64
