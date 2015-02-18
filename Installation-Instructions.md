@@ -4,6 +4,14 @@ Below are tested installation instructions for the following dependencies:
 * PIL (Python 2.7) or Pillow (Python 3.4)
 * Pyganim
 
+# Ubuntu
+
+## Python 2.7
+
+```
+sudo apt-get install python-pygame
+```
+
 # Linuxmint x64
 
 ## Python 2.7
