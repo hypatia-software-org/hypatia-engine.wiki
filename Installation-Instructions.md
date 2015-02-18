@@ -9,7 +9,7 @@ Below are tested installation instructions for the following dependencies:
 ## Python 2.7
 
 ```
-sudo apt-get install python-pygame
+sudo apt-get install python-pygame python-pip
 ```
 
 # Linuxmint x64
