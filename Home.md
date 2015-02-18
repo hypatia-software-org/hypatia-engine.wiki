@@ -1,6 +1,6 @@
 ![Latest build examples/exploremap.py](http://i.imgur.com/bVLCMq4.png)
 
-Official support channel: irc.rizon.net #hypatia-engine -- my nick is _lillian_.
+Official IRC support channel (Freenode): irc.freenode.net #hypatia-engine -- my nick is _lillian_.
 
 Before you get started:
 * [Project README](https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine)
