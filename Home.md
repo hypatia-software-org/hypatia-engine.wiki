@@ -1,8 +1,6 @@
 ![Latest build examples/exploremap.py](http://i.imgur.com/bVLCMq4.png)
 
-To get acclimated with the game engine, see [[Current Features]].
-
-Before you started:
+Before you get started:
 * [[Current Features]], [[Planned Features]]
 * [[Support]]
 * [[Development Tools]]
