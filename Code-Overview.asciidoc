@@ -63,3 +63,14 @@ tilemap = tiles.TileMap('debug', blueprint)
 ```
 
 Remember, a +TileSwatch+ is how +TileMap+ knows how to extrapolate +TileProperties+ and graphic data for blitting to the respective layer surface.
+
+Hypatia Engine comes with a default +TileSwatch+ called _debug_ in +resources/tileswatches/debug+. The aforementioned directory contains:
+
+  * block-bottom.png
+  * block.png
+  * block-top.png
+  * default.png
+  * swatch.ini
+  * water.png
+
+The PNG files are... The swatch.ini file is...
