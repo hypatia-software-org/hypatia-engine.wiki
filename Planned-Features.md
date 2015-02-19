@@ -1,7 +1,6 @@
-* more examples
-* screenshots
 * better default/debug sprites
 * installer
+* unit testing
 
 I'm not sure if I want to redo TileMap so that it consists of actual tile images and not just layer images. Maybe there could be another version of TileMap that actually holds the tiles. I'm thinking about code reusability for the map editor. Maybe the layer technique could be an optional method that does the optimization.
 
