@@ -54,6 +54,8 @@ for surface in tilemap.layer_images:
     pass
 ```
 
+== TileSwatch
+
 A +TileSwatch+ defines tile graphics and properties. A tile's properties are set in +tileswatch.ini+. Below the +TileSwatch+ we're defining is +'debug'+, which comes as a default +TileSwatch+ with Hypatia Engine:
 
 ```python
