@@ -46,7 +46,7 @@ Each tile has its associated +TileProperties+, you can access them via their til
 tilemap[(3, 3)]
 ```
 
-The +TileMap+ object is basically some data + each layer of tiles as a single image in a list:
+The +TileMap+ object is basically some meta data + each layer of tiles as a single image in a list:
 
 ```python
 for surface in tilemap.layer_images:
