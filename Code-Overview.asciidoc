@@ -74,3 +74,11 @@ Hypatia Engine comes with a default +TileSwatch+ called _debug_ in +resources/ti
   * water.png
 
 The PNG files are... The swatch.ini file is...
+
+= sprites module
+
+= render module
+
+= constants module
+
+= game module
