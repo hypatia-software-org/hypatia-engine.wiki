@@ -101,7 +101,7 @@ hat = sprites.Walkabout('hat')
 
 This will organize the sprites from +resources/walkabouts/hat+ (included by default in Hypatia Engine).
 
-+Walkabout+ objects can have children +Walkabout+ objects. All this means is that a child +Walkabout+'s position is always relative to its parent. If you draw the parent +Walkabout+, it draws its (if any) available children.
++Walkabout+ objects can have children +Walkabout+ objects. All this means is that a child +Walkabout+ position is always relative to its parent. If you draw the parent +Walkabout+, it draws its (if any) available children.
 
 Assign the +hat+ +Walkabout+ as a child to a new player +Walkabout+:
 
