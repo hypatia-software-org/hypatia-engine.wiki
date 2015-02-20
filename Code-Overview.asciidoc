@@ -89,6 +89,18 @@ block-bottom=impass_all
 
 = sprites module
 
+Graphical abstractions of game objects, e.g., player, enemy.
+
+== Walkabout
+
+A +Walkabout+ is just a collection of graphical representations of a stateful game object, like a human player, and its states of directions and actions. You can create a Walkabout for anything:
+
+```python
+hat = sprites.Walkabout('hat')
+```
+
+This will organize the sprites from +resources/walkabouts/hat+ (included by default in Hypatia Engine).
+
 = render module
 
 = constants module
