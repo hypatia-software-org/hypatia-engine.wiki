@@ -2,6 +2,9 @@ The game engine package is currently divided into the following module:
 
   * link:#tiles-module[Tiles Module]
   * link:#sprites-module[Sprites Module]
+
+    ** link:#walkabout[Walkabout]
+
   * render
   * constants
 
