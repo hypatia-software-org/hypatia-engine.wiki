@@ -109,7 +109,7 @@ Assign the +hat+ +Walkabout+ as a child to a new player +Walkabout+:
 player = sprites.Walkabout(children=[hat])
 ```
 
-+Walkabout+ can take a list of +Walkabout+s to assign as "children". In the instance above does not define the +Walkabout+ directory--it defaults to +debug+ (+resources/walkabouts/debug+).
++Walkabout+ can take a list of +Walkabout+ objects to assign as "children". In the instance above does not define the +Walkabout+ directory--it defaults to +debug+ (+resources/walkabouts/debug+).
 
 = render module
 
