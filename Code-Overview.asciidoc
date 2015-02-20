@@ -1,7 +1,7 @@
 The game engine package is currently divided into the following module:
 
   * link:#tiles-module[Tiles Module]
-  * sprites module
+  * link:#sprites-module[Sprites Module]
   * render
   * constants
 
@@ -87,7 +87,7 @@ water=impass_all,requires_boat
 block-bottom=impass_all
 ```
 
-= sprites module
+= Sprites Module
 
 Graphical abstractions of game objects, e.g., player, enemy.
 
