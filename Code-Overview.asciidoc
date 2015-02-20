@@ -73,7 +73,7 @@ Hypatia Engine comes with a default +TileSwatch+ called _debug_ in +resources/ti
   * swatch.ini
   * water.png
 
-The PNG files are... The swatch.ini file is...
+The PNG files are uniform size images for creating a tilemap. The swatch.ini file define the properties for the aforementioned PNGs (tiles!).
 
 = sprites module
 
