@@ -1,7 +1,7 @@
 The game engine package is currently divided into the following module:
 
-  * tiles
-  * sprites
+  * #tiles[tiles]
+  * #sprites-module[sprites module]
   * render
   * constants
 
