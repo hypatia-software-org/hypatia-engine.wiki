@@ -86,6 +86,7 @@ wall=impass_all
 water=impass_all,requires_boat
 block-bottom=impass_all
 ```
+
 = sprites module
 
 Graphical abstractions of game objects, e.g., player, enemy.
