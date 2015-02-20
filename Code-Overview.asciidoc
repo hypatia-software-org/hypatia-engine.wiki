@@ -102,6 +102,14 @@ This will organize the sprites from +resources/walkabouts/hat+ (included by defa
 
 +Walkabout+ objects can have children +Walkabout+ objects. All this means is that a child +Walkabout+'s position is always relative to its parent. If you draw the parent +Walkabout+, it draws its (if any) available children.
 
+Assign the +hat+ +Walkabout+ as a child to a new player +Walkabout+:
+
+```python
+player = sprites.Walkabout(children=[hat])
+```
+
++Walkabout+ can take a list of +Walkabout+s to assign as "children". In the instance above does not define the +Walkabout+ directory--it defaults to +debug+ (+resources/walkabouts/debug+).
+
 = render module
 
 = constants module
