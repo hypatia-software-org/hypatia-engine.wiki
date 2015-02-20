@@ -1,13 +1,13 @@
 The game engine package is currently divided into the following module:
 
-  * #tiles[tiles]
-  * #sprites-module[sprites module]
+  * [[Tiles Module|#tiles-module]]
+  * sprites module
   * render
   * constants
 
 Checkout +examples/exploremap.py+ for a functional demo.
 
-= tiles module
+= Tiles Module
 
 You use 3D lists of tile names to create a +TileMap+:
 
