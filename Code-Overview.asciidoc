@@ -99,6 +99,12 @@ Graphical abstractions of game objects, e.g., player, enemy.
 
 Loads a GIF from path, as well as its meta counterpart. A meta animation is just the mask and anchors of a respective animation.
 
+```python
+gif = sprites.Animation('path/to/animated.gif')
+```
+
+Animation gives us two http://inventwithpython.com/pyganim/(Pyganim) instances: +gif.gif+ and gif.meta_gif+. So if path is +path/to/animated.gif+ then +Animation+ will load +meta_gif+ as +path/to/meta_animated.gif+.
+
 == Walkabout
 
 A +Walkabout+ is just a collection of graphical representations of a stateful game object, like a human player, and its states of directions and actions. You can create a Walkabout for anything:
