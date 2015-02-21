@@ -3,6 +3,7 @@ The game engine package is currently divided into the following module:
   * link:#tiles-module[Tiles Module]
 
     ** link:#tileswatch[TileSwatch Class]
+    ** AnimatedTile?
 
   * link:#sprites-module[Sprites Module]
 
