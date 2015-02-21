@@ -94,6 +94,10 @@ block-bottom=impass_all
 
 Graphical abstractions of game objects, e.g., player, enemy.
 
+== Animation
+
+Loads a GIF from path, as well as its meta counterpart. A meta animation is just the mask and anchors of a respective animation.
+
 == Walkabout
 
 A +Walkabout+ is just a collection of graphical representations of a stateful game object, like a human player, and its states of directions and actions. You can create a Walkabout for anything:
