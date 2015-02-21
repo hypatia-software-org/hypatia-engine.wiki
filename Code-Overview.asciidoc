@@ -3,10 +3,11 @@ The game engine package is currently divided into the following module:
   * link:#tiles-module[Tiles Module]
   * link:#sprites-module[Sprites Module]
 
-    ** link:#walkabout[Walkabout]
+    ** link:#animation[Animation Class]
+    ** link:#walkabout[Walkabout Class]
 
-  * render
-  * constants
+  * render module
+  * constants module
 
 Checkout +examples/exploremap.py+ for a functional demo.
 
