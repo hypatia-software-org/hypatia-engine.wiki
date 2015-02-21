@@ -116,6 +116,8 @@ player = sprites.Walkabout(children=[hat])
 
 = render module
 
+Effects and screen stuff...
+
 = constants module
 
 = game module
