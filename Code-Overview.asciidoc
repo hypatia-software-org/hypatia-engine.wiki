@@ -94,6 +94,10 @@ water=impass_all,requires_boat
 block-bottom=impass_all
 ```
 
+== AnimatedTile
+
+Can have effects like shift_palette.
+
 = Sprites Module
 
 Graphical abstractions of game objects, e.g., player, enemy.
