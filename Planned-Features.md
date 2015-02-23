@@ -2,11 +2,11 @@
 
 * installer
 * unit testing
+* docstrings up-to-date
 
 # Wiki
 
 * More videos/screencast gifs of game.
-* test hat animations with actual animations to test anchoring.
 * YouTube videos.
 * Wiki needs instructions for the designer/easy instructions for sprites and such.
 
@@ -18,8 +18,9 @@ Generic structures for algorithms, i.e.:
 
 # render/effects
 
- * surface/screen distortions
- * nodraw replacements (tiles, color, image)
+* surface/screen distortions
+* nodraw replacements (tiles, color, image)
+* test hat animations with actual animations to test anchoring.
 
 # Procedural generation
 
@@ -30,6 +31,7 @@ Generic structures for algorithms, i.e.:
 # Tile map
 
 * Paralax
+* 3d blueprint_from_string support
 * set player pos
 
 # Entities
