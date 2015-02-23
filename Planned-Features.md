@@ -1,8 +1,14 @@
-* better default/debug sprites
+# General
+
 * installer
 * unit testing
 
-More videos/screencast gifs of game. new default tiles. test hat animations. YouTube videos.
+# Wiki
+
+* More videos/screencast gifs of game.
+* test hat animations with actual animations to test anchoring.
+* YouTube videos.
+* Wiki needs instructions for the designer/easy instructions for sprites and such.
 
 # algorithms
 
