@@ -16,9 +16,10 @@ Generic structures for algorithms, i.e.:
 * a*
 * bsp
 
-# effects
+# render/effects
 
  * surface/screen distortions
+ * nodraw replacements (tiles, color, image)
 
 # Procedural generation
 
@@ -29,6 +30,7 @@ Generic structures for algorithms, i.e.:
 # Tile map
 
 * Paralax
+* set player pos
 
 # Entities
 
