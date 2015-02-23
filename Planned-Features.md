@@ -33,6 +33,9 @@ Generic structures for algorithms, i.e.:
 * Paralax
 * 3d blueprint_from_string support
 * set player pos
+* cycle_palette added as tile_property; example is water tile; see swatch.ini
+* AnimatedTile, with effects support, e.g., shift_pallete; reflect changes in Walkabout
+* Fuller implementation/configuration of the anchor/Walkabout child system. test/debug with animated children. make animated hat/helmet?
 
 # Entities
 
