@@ -5,16 +5,17 @@ link:Screenshots-and-Recordings[See more screenshots!]
 Contacting, following Lillian:
 
  * Official IRC support channel (Freenode): irc.freenode.net #hypatia-engine -- my nick is _lillian_.
- * [Lily's Twitter](https://twitter.com/LilyLemmer)
+ * link:https://twitter.com/LilyLemmer[Lily's Twitter]
 
 Before you get started:
 
-* [Project README](https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine)
+* link:https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine[Github Project README]
 * link:Current-Features[Current Features], link:Planned-Features[Planned Features]
-* [[Support]]
-* [[Development Tools]]
+* link:Support[Platform Support]
+* link:Development-Tools[Recommended Development Tools]
 
 Getting started:
 
-* [[Installation Instructions]]
-* [[Code Overview]]
+* link:Installation-Instructions[Installation-Instructions]
+* link:Code-Overview[Code Overview]
+
