@@ -1,8 +1,6 @@
 ![Hypatia Engine Version 0.1.0](http://i.imgur.com/2Uju3L1.gif)
 
-image:http://i.imgur.com/2Uju3L1.gif[Hypatia Engine Version 0.1.0]
-
-[[See more screenshots!|Screenshots-and-Recordings]]
+link:Screenshots-and-Recordings[See more screenshots!]
 
 Contacting, following Lillian:
 
