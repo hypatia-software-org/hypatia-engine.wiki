@@ -1,7 +1,7 @@
 # General
 
 * installer
-* cleanup
+* code cleanup, optimization
 * unit testing
 * docstrings up-to-date
 
