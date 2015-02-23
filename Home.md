@@ -1,5 +1,7 @@
 ![Hypatia Engine Version 0.1.0](http://i.imgur.com/2Uju3L1.gif)
 
+[[See more screenshots!|Screenshots-and-Recordings]]
+
 Contacting, following Lillian:
  * Official IRC support channel (Freenode): irc.freenode.net #hypatia-engine -- my nick is _lillian_.
  * [Lily's Twitter](https://twitter.com/LilyLemmer)
