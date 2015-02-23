@@ -4,7 +4,7 @@ link:Screenshots-and-Recordings[See more screenshots!]
 
 Contacting, following Lillian:
 
- * link:https://webchat.freenode.net/?channels=hypatia-engine&server=irc.freenode.net[Official chat] on IRC/Freenode: _irc.freenode.net_ _#hypatia-engine_ -- my nick is _lillian_.
+ * link:https://webchat.freenode.net/?channels=hypatia-engine[Official chat on IRC/Freenode]: _irc.freenode.net_ _#hypatia-engine_ -- my nick is _lillian_.
  * link:https://twitter.com/LilyLemmer[Lily's Twitter]
  * lillian.lynn.lemmer@gmail.com
 
