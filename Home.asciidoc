@@ -10,7 +10,7 @@ Contacting, following Lillian:
 Before you get started:
 
 * [Project README](https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine)
-* link:Current-Features, [[Planned Features]]
+* link:Current-Features[Current Features], link:Planned-Features[Planned Features]
 * [[Support]]
 * [[Development Tools]]
 
