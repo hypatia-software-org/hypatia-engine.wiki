@@ -1,6 +1,6 @@
-image:http://i.imgur.com/2Uju3L1.gif[Version 0.1.0]
+image:http://i.imgur.com/2Uju3L1.gif["Version 0.1.0",align='right']
 
-link:Screenshots-and-Recordings["See more screenshots!",align='right']
+link:Screenshots-and-Recordings[See more screenshots!]
 
 Contacting, following Lillian:
 
