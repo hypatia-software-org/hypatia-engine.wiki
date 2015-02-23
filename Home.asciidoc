@@ -4,7 +4,7 @@ link:Screenshots-and-Recordings[See more screenshots!]
 
 Contacting, following Lillian:
 
- * Official IRC support channel (Freenode): irc.freenode.net #hypatia-engine -- my nick is _lillian_.
+ * link:http://chat.mibbit.com/?channel=%23chat&server=irc.mibbit.net[Official chat] on IRC/Freenode: _irc.freenode.net_ _#hypatia-engine_ -- my nick is _lillian_.
  * link:https://twitter.com/LilyLemmer[Lily's Twitter]
  * lillian.lynn.lemmer@gmail.com
 
