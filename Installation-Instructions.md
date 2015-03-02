@@ -48,7 +48,7 @@ http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame
 
 I happen to had to use a backup laptop: Windows 7 x64 with Python 2.7 x86. Here's what I did:
 
-----
+```
 > C:\Python27\Scripts\pip.exe install -r pygame‑1.9.2a0‑cp27‑none‑win32.whl
 > C:\Python27\Scripts\pip.exe install pyganim pillow
-----
+```
