@@ -2,7 +2,7 @@
 
 # Version 0.2.0
 
-# 0.2.0 nightlies
+## 0.2.0 nightlies
 
 ![Hypatia Engine 0.2.0 nightly](http://i.imgur.com/9Rka0Cj.png)
 
