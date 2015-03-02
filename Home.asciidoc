@@ -1,4 +1,4 @@
-image:http://i.imgur.com/2Uju3L1.gif["Version 0.1.0"]
+image:http://i.imgur.com/9Rka0Cj.png["a 0.2.0 nightly"]
 
 link:Screenshots-and-Recordings[See more screenshots!]
 
