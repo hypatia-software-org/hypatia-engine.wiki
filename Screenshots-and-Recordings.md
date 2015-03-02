@@ -1,3 +1,11 @@
+[Timeline on Imgur](http://imgur.com/a/Geumh)
+
+# Version 0.2.0
+
+# 0.2.0 nightlies
+
+![Hypatia Engine 0.2.0 nightly](http://i.imgur.com/9Rka0Cj.png)
+
 # Version 0.1.0
 
 ![Hypatia Engine Version 0.1.0](http://i.imgur.com/bVLCMq4.png)
