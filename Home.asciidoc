@@ -6,6 +6,7 @@ Contacting, following Lillian:
 
  * link:https://webchat.freenode.net/?channels=hypatia-engine[Official chat on IRC/Freenode]: _irc.freenode.net_ _#hypatia-engine_ -- my nick is _lillian_.
  * link:https://twitter.com/LilyLemmer[Lily's Twitter]
+ * http://lilyscode.tumblr.com[Lily's Tumblr (Code Blog)]
  * lillian.lynn.lemmer@gmail.com
 
 Before you get started:
