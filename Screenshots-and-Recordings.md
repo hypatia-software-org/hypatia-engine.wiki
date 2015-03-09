@@ -4,6 +4,12 @@
 
 ## 0.2.0 nightlies
 
+### 2015-03-09
+
+![Hypatia Engine 0.2.0 nightly](http://i.imgur.com/F4eRbYS.gif)
+
+### Older
+
 ![Hypatia Engine 0.2.0 nightly](http://i.imgur.com/9Rka0Cj.png)
 
 # Version 0.1.0
