@@ -1,0 +1,92 @@
+= This Document
+
+This document is a horrible mess, it's extremely rough, so beware. It'll be refined in due time.
+
+This document describes the development, API requirements for Hypatia Engine.
+
+Requirements > API > Code
+
+= Summary
+
+Hypatia Engine is a 2D adventure game engine. Hypatia Engine can be used entirely as a framework, but it also has helpful applications for building a Hypatia Engine project.
+
+components:
+
+  * Renderer
+  * Simulation
+  * Texture management
+
+    ** Fonts/text
+    ** Sprites
+    ** Animation, e.g., Walkabout, Weapon
+
+  * Menus
+
+    ** Dialogs, interactive dialogs and menus
+
+  * Stats
+  * Inventory
+  * Save & Load
+  * Tilemaps
+  * Combat
+  * Triggers
+  * Cutscenes
+  * State Management (State Stack)
+  * Quests and Narrative
+
+== Rework the below into above for this section
+
+Hypatia Engine is broken down into the following components:
+
+  * maps
+
+    ** TileMap: graphical and meta representation
+    ** Map management: "door"/portal management
+
+  * Simulation
+
+    ** SimulationScene: the room/scenario/scene; the collection of objects to interact. A scene may comprise of a map, or may just be a menu? Also optionally takes an array of interactive objects, "entities," e.g., the player, npcs, and handles their interaction/behavior, while the actual definitions of such behavior are in the interactive/dynamic object itself, e.g., object.quack might cause object2.quack for some reason based on simulation conditions.
+    ** physics?
+
+  * sprites
+  * audio
+  * dialog
+  * interactive/dynamic objects (need better word); includes the main player, anything the player can interact with, or anything that uses its own rules for behavior or change.
+  * effects; lighting, particle physics
+
+= State Management (State Stack)
+
+You can think of a game having several states, such as a JRPG:
+
+  * combat
+  * menu
+  * world map
+  * local map
+
+Said states, like _combat_, have stateful information about them, e.g., opponent, party, and background.
+
+It's the job of the _state machine_ to use the update() method of the right _game state_. A _game state_ should have the following methods:
+
+  * update
+  * render
+  * on_enter(): action to take when state is entered
+  * on_exit(): action to take when state is exited
+
+REMEMBER: duck typing! If it looks like a duck, and quack()s like a duck, it's a duck!
+
+Managing the game state. A game loop--calling an update function every frame. And basically, what is "updated" for a frame is based on the game's state, e.g., menu, combat, world map, local map.
+
+So the main loop needs a _state machine_ for performing a series of updates depending upon the game state (e.g., menu, world map) and handing off the new state of the game state (the new updated data) to the renderer.
+
+== State Stack
+
+The game's main loop will refer to the state stack's update() method, which runs the update() method of the _game state_ instance contained in the stack array's zeroth element.
+
+So again, a StackState is really a list with methods to add a "head" (insert item at index 0) and to "pop the head off"--to destroy the zeroth element's game state instance, thus returning us to our former game state's state.
+
+The StateStack has the folowing methods:
+
+  * update():
+  * pop_off_head():
+  * append_head():
+
