@@ -13,14 +13,24 @@ Hypatia Engine is a 2D adventure game engine. Hypatia Engine can be used entirel
 components:
 
   * Renderer
-  * Simulation
+  * Physics
+
+    ** DirectionalVelecity: 2D directional velocity, 8 directions.
+    ** Particle physics
+
+  * Effects
+
+    ** Lighting
+
+  * Audio management
   * Texture management
 
     ** Fonts/text
     ** Sprites
     ** Animation, e.g., Walkabout, Weapon
+    ** Animation anchoring (anchor one animation to another)
 
-  * Menus
+  * Quests and Narrative
 
     ** Dialogs, interactive dialogs and menus
 
@@ -28,31 +38,30 @@ components:
   * Inventory
   * Save & Load
   * Tilemaps
+
+    ** Support for Tiled editor
+    ** Door editor/portal management
+    ** Static decal support
+    ** Compile each layer as single surface
+    ** Layer support
+    ** Tilesheet support
+    ** Alpha transparency
+    ** Animated tile support
+    ** Our own map editor, akin to OHRRPGCE
+
   * Combat
+  * Entities
+
+    ** Human player
+    ** NPC
+
   * Triggers
   * Cutscenes
   * State Management (State Stack)
-  * Quests and Narrative
 
-== Rework the below into above for this section
-
-Hypatia Engine is broken down into the following components:
-
-  * maps
-
-    ** TileMap: graphical and meta representation
-    ** Map management: "door"/portal management
-
-  * Simulation
-
-    ** SimulationScene: the room/scenario/scene; the collection of objects to interact. A scene may comprise of a map, or may just be a menu? Also optionally takes an array of interactive objects, "entities," e.g., the player, npcs, and handles their interaction/behavior, while the actual definitions of such behavior are in the interactive/dynamic object itself, e.g., object.quack might cause object2.quack for some reason based on simulation conditions.
-    ** physics?
-
-  * sprites
-  * audio
-  * dialog
-  * interactive/dynamic objects (need better word); includes the main player, anything the player can interact with, or anything that uses its own rules for behavior or change.
-  * effects; lighting, particle physics
+    ** World map state:
+    ** Local map state:
+    ** Menu state:
 
 = State Management (State Stack)
 
@@ -86,7 +95,12 @@ So again, a StackState is really a list with methods to add a "head" (insert ite
 
 The StateStack has the folowing methods:
 
-  * update():
-  * pop_off_head():
-  * append_head():
+  * update(): update the stack's head game state (gamestate.update())
+  * pop_off_head(): delete the zeroth element, remove the zeroth element reference to a game state object
+  * append_head(): add a game state at the zeroth element (pushing all the other elements down by one, we don't lose any data), this is basically list.insert(0, ...)
+  * render(): render the stack's head game state (gamestate.render())
+
+= References
+
+  * http://gamedevelopment.tutsplus.com/articles/how-to-build-a-jrpg-a-primer-for-game-developers--gamedev-6676
 
