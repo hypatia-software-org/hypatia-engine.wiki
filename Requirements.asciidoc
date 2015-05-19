@@ -1,18 +1,30 @@
 = This Document
 
-This document is a horrible mess, it's extremely rough, so beware. It'll be refined in due time.
-
 This document describes the development, API requirements for Hypatia Engine.
 
 Requirements > API > Code
+
+I think you could call this the _design requirements_?
 
 = Summary
 
 Hypatia Engine is a 2D adventure game engine. Hypatia Engine can be used entirely as a framework, but it also has helpful applications for building a Hypatia Engine project.
 
-components:
+Hypatia Engine consists of the following components (if an item links to a wiki page, it means it's completed, or with notes):
+
+  * User Interface
+
+    ** Menus
+    ** Gameplay
+    ** Battle
 
   * Renderer
+
+    ** Windowed
+    ** Fullscreen
+    ** Filter
+    ** Graphics settings
+
   * Physics
 
     ** DirectionalVelecity: 2D directional velocity, 8 directions.
@@ -20,9 +32,19 @@ components:
 
   * Effects
 
-    ** Lighting
+    ** Simple lighting
 
   * Audio management
+    
+    ** Music
+
+      *** Dynamic, context music
+
+    ** Sound Effects
+
+      *** Environment
+      *** Voices?
+
   * Texture management
 
     ** Fonts/text
@@ -35,6 +57,10 @@ components:
     ** Dialogs, interactive dialogs and menus
 
   * Stats
+
+    ** Usage-based item stats; experience_triggers, ability_experience_requirements
+    ** *note:* plans for the hypatia game engine do not include conventional RPG stats for the player, only item proficiency stats.
+
   * Inventory
   * Save & Load
   * Tilemaps
@@ -48,6 +74,8 @@ components:
     ** Alpha transparency
     ** Animated tile support
     ** Our own map editor, akin to OHRRPGCE
+    ** Save, load
+    ** Live updates and changes
 
   * Combat
   * Entities
