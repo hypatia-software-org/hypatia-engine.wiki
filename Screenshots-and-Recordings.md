@@ -1,5 +1,7 @@
 [Timeline on Imgur](http://imgur.com/a/Geumh)
 
+This document needs way more screen shots :p
+
 # Version 0.2.0
 
 ## 0.2.0 nightlies

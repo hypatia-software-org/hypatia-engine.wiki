@@ -1,18 +1,16 @@
 = Hypatia Engine API
 
-This draft was written to create an ideal API for Hypatia-Engine; Hypatia-Engine will be updated accordingly.
+The API is based on the Design Requirements document. This document was written prior to code, it is the guideline to which an interface is provided.
 
-== The Example Script
+The requirements doc isn't finished yet, but here's some notes:
 
-----
+   * The API will be broken down into several pages
+   * This document will act as an overview and summary as well as an index
+   * This document will provide an example script (the simplest possible ["quick setup"]) as well as links to other usage examples, example projects
 
-----
+= Notes
 
-== Physics Module
-
-=== TwoDimensionalVelocity Class
-
-
+Below are notes I jotted down at some point in time which are by no means an official API, or an API to be implemented. They are solely as suggested and rememberence. The Design Requirements must be formulated prior to the API, which has not been achieved, yet.
 
 == Rooms Module
 
@@ -56,8 +54,4 @@ tilemap = rooms.TileMap(...)
 == Render
 
 === render_room
-
-=== Camera
-
-This is currently "viewport."
 

@@ -1,6 +1,4 @@
-You may want to read [[Planned Features]].
-
-This page will contain a thorough list of features provided through the engine.
+This document comes prior to the release of the API and Requirements doc. In the future, this document will merely be an extrapolation of the completed items therein Design Requirements. This list is not up-to-date and may be deleted in the future.
 
 # Entities
 

@@ -1,4 +1,4 @@
-This document is meant to explain all game mechanics found in Untitled Game—henceforth refered to as UG.
+This document is meant to explain all game mechanics for Hypatia (the game).
 
 # General Overview
 
@@ -176,3 +176,137 @@ The general gun technology is around 1810-1850ish. So we're dealing with crossbo
 So each mechanical weapon could take up to 10 seconds to reload, but that 10 seconds can be partitioned into multiple stages of smaller increments of time. So if you're in a long battle with a boss or something, instead of not being able to attack or do anything for 10 whole seconds--you just need to duck away for 2.5 seconds 4 times*. Then if a threat does come too near, you can take care of it with your other weapon and start reloading again from the last stage you past. *The stages do not have to--and probably shouldn't--be equal measures.
 
 This should lead to a risk-reward situation. The player balancing between reloading for just a second longer to clear the stage/finish reloading or to abandon it for the time being and take care of those goblins who are looking mighty thirsty at your various orifices.   
+
+# Weapon Generation
+
+Taken from old document Weapon-Generation.md...
+
+## Name Requirements
+
+Organized by Model
+
+## Melee
+
+### Sword
+
+#### Short Sword
+
+* Damage = Slash
+* Weight = Light
+* Handed = One
+
+#### Long Sword
+
+* Damage = Slash
+* Weight = Heavy
+* Handed = One
+
+#### Claymore
+
+* Damage = Slash
+* Weight = Heavy
+* Handed = Two
+
+#### Katanna
+
+* Damage = Slash & Stab
+* Weight = Light
+* Handed = Two
+
+#### Rapier
+
+* Damage = Slash
+* Weight = Light
+* Handed = One
+
+### Axe
+
+#### Hachette
+
+* Damage = Slash
+* Weight = Light
+* Handed = One
+
+#### Battle Axe
+
+* Damage = Slash and Stab
+
+### Club
+
+#### Basic Club
+
+* Damage = Bash
+* Handed = One
+
+#### Mace
+
+* Damage = Bash and Stab
+* Handed = One
+
+### Whip
+
+#### Whip
+
+* Damage = Bash and Slash
+* Weight = Light
+* Handed = One
+
+#### Morning Star
+
+* Damage = Bash and Stab
+* Weight = Light
+* Handed = One
+
+### Knife
+
+### Staff/Long Stick
+
+#### Bō
+
+* Damage = Bash
+* Weight = Light
+* Handed = Two
+
+#### Glaive
+
+* Damage = Slash
+* Weight = Light
+* Handed = Two
+
+#### Spear
+
+* Damage = Stab
+* Weight = Light
+* Handed = One
+
+#### Pike
+
+* Damage = Stab
+* Weight = Light
+* Handed = Two
+
+### Gauntlet/Fist
+
+#### Claws
+
+* Damage = Slash
+
+#### Metal Knuckles
+
+* Damage = Bash
+* Weight = Light
+
+## Projectile
+
+### Thrown
+
+### Slingshot
+
+### Bow
+
+### Crossbow
+
+### Handcannon
+
+### Rifle
+

@@ -1,4 +1,3 @@
 * [[Installation-Instructions]]
-* [[Current-Features]]
-* [[Planned-Features]]
+* [[Requirements]]
 * [[Support]]
