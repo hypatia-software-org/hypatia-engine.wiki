@@ -1,10 +1,8 @@
-= This Document
+= Design Requirements
 
 This document describes the development, API requirements for Hypatia Engine.
 
-Requirements > API > Code
-
-I think you could call this the _design requirements_?
+Requirements > API > Code.
 
 = Summary
 
@@ -15,15 +13,22 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
   * User Interface
 
     ** Menus
+    ** Settings
+
+      *** Video: fullscreen/windowed
+      *** Audio
+      *** Input: joystick and key config
+
     ** Gameplay
     ** Battle
 
   * Renderer
 
-    ** Windowed
-    ** Fullscreen
     ** Filter
-    ** Graphics settings
+    ** Full screen
+    ** Windowed
+    ** Arbitrary resolutions
+    ** Automatic surface conversions (pygame efficiency) and caching?
 
   * Physics
 
@@ -43,14 +48,36 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
     ** Sound Effects
 
       *** Environment
-      *** Voices?
+      *** Voices: meepspeak/synth voices
+
+  * Resource manager
+
+    ** Scans resources to check for changes, if so regens or clears necessary caches, otherwise previous caches are used
+    ** Automatic surface conversions (pygame efficiency) are chached
 
   * Texture management
 
     ** Fonts/text
     ** Sprites
+
+      *** Spritesheet support
+      *** Single image support
+      *** Automated/caching mask support
+
     ** Animation, e.g., Walkabout, Weapon
-    ** Animation anchoring (anchor one animation to another)
+
+      *** Eventually remove pyganim as dependency, make a better animation object more suited to the operations of Hypatia Engine
+      *** Support for animations using spritesheets
+      *** Automated/caching mask support
+      *** GIF support
+      *** Animation anchoring (anchor one animation to another); pin an animation to another based on unique color values, e.g., a unique red pixel on a hat animation is afixed to the position of the same color which is similarly only present in one pixel per frame of the walkabout animation.
+
+  * Entities
+
+    ** frame-independent movement, esp. utilizing physics libraries
+    ** Players: basic interplayer support, inc., human and NPC
+    ** easy-to-access current_surface() for blitting
+    ** absolute positional data
 
   * Quests and Narrative
 
@@ -69,13 +96,23 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
     ** Door editor/portal management
     ** Static decal support
     ** Compile each layer as single surface
+    ** Store data/tiles in easily managed dictionaries which exist in a list to represent layers and their tiles.
+
+      *** Key: (x, y)
+      *** Value: Tile()
+
     ** Layer support
+
+      ** Efficiently compile each layer of tiles to a respective image
+      ** Alpha transparency
+
     ** Tilesheet support
-    ** Alpha transparency
+    ** Create from string
     ** Animated tile support
     ** Our own map editor, akin to OHRRPGCE
     ** Save, load
     ** Live updates and changes
+    ** wallmap index: cache impassability data from each tile therein the list of dictionaries which represent layers and their tiles (x, y) as key; see "store data/tiles in easily managed dictionaries"
 
   * Combat
   * Entities
