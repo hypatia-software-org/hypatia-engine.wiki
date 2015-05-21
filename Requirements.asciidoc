@@ -106,6 +106,7 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
       ** Efficiently compile each layer of tiles to a respective image
       ** Alpha transparency
 
+    ** Tile which references tilesheet area, but holds no actual image
     ** Tilesheet support
     ** Create from string
     ** Animated tile support
