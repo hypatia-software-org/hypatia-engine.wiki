@@ -129,6 +129,9 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
     ** Local map state:
     ** Menu state:
 
+  * Examples; many quality examples for different kinds of games
+  * Excellent documentation, api docs, enduser docs (for the GUI tools), articles or blog-type with various usage examples, how-tos, etc. Walkthroughs.
+
 = State Management (State Stack)
 
 You can think of a game having several states, such as a JRPG:
