@@ -177,7 +177,7 @@ ____
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
 ____
- This section should describe the way the system would be upgraded to newer versions. It should also relate to the following questions:
+This section should describe the way the system would be upgraded to newer versions. It should also relate to the following questions:
 
   * How will these upgrades be distributed (Internet, CD)?
   * How (if at all) will an appropriate license be distributed and verified?
@@ -194,7 +194,8 @@ ____
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
 ____
-This section should describe the way the uninstall would be done, who would be authorized to perform it, what resources would be needed, what data would be left behind, and what would happen to that data when re-installing on a computer after an uninstall. Don't forget to consider the implications of your licensing scheme.____
+This section should describe the way the uninstall would be done, who would be authorized to perform it, what resources would be needed, what data would be left behind, and what would happen to that data when re-installing on a computer after an uninstall. Don't forget to consider the implications of your licensing scheme.
+____
 
 = Development
 
