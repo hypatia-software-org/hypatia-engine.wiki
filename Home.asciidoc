@@ -2,21 +2,22 @@ image:http://i.imgur.com/9Rka0Cj.png["a 0.2.0 nightly"]
 
 link:Screenshots-and-Recordings[See more screenshots!]
 
-Contacting, following Lillian:
+= Contacting, following Lillian:
 
  * Nickname "Lillian" on link:http://irc.lillian.link/[irc.lillian.link]; always in official hypatia IRC channel (#hypatia)
  * link:https://twitter.com/LilyLemmer[Lily's Twitter]
  * http://lilyscode.tumblr.com[Lily's Tumblr (Code Blog)]
  * lillian.lynn.lemmer@gmail.com
 
-Before you get started:
+= Important documents for Hypatia Engine development
+
+* link:High-Level-Design-Document[]
+* link:Game-Design-Document[]
+
+= Game Creators: Before you get started:
 
 * link:https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine[Github Project README]
-* link:Game-Design-Document[]
 * link:Platform-Support[]
 * link:Recommended-Development-Tools[]
-
-Getting started:
-
 * link:Installation-Instructions[]
 
