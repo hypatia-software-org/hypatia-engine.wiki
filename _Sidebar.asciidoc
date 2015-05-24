@@ -1,4 +1,11 @@
-* link:Installation-Instructions[]
-* link:Game-Design-Document[]
-* link:Support[]
-* link:Recommended-Development-Tools[]
+= Project Abstract
+
+  * link:High-Level-Design-Document[]
+  * link:Game-Design-Document[]
+
+= User Resources
+
+  * link:Installation-Instructions[]
+  * link:Support[]
+  * link:Recommended-Development-Tools[]
+
