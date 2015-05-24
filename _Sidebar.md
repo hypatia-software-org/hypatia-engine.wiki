@@ -1,4 +1,4 @@
-* [[Installation Instructions]]
-* [[Game Design Document]]
-* [[Support]]
-* [[Development Tools]]
+* link:Installation-Instructions[]
+* link:Game-Design-Document[]
+* link:Support[]
+* link:Recommended-Development-Tools[]
