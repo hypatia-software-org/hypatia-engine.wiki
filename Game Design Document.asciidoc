@@ -1,8 +1,14 @@
-= Design Requirements
+= Game Design Document (GDD)
 
 This document describes the development, API requirements for Hypatia Engine.
 
 Requirements > API > Code.
+
+== What a GDD is according to Wikipedia
+
+____
+A game design document (often abbreviated GDD) is a highly descriptive living design document of the design for a video game.[1][2][3][4] A GDD is created and edited by the development team and it is primarily used in the video game industry to organize efforts within a development team. The document is created by the development team as result of collaboration between their designers, artists and programmers as a guiding vision which is used throughout the game development process. When a game is commissioned by a game publisher to the development team, the document must be created by the development team and it is often attached to the agreement between publisher and developer; the developer has to adhere to the GDD during game development process.
+____
 
 = Summary
 
@@ -173,10 +179,6 @@ The StateStack has the folowing methods:
   * append_head(): add a game state at the zeroth element (pushing all the other elements down by one, we don't lose any data), this is basically list.insert(0, ...)
   * render(): render the stack's head game state (gamestate.render())
 
-= References
-
-  * http://gamedevelopment.tutsplus.com/articles/how-to-build-a-jrpg-a-primer-for-game-developers--gamedev-6676
-
 = Notes/Old Planned Features Doc
 
 Below are notes from an old Planned Features doc of mine, I'll rework it into the above, they are merely here as notes of remembance, they have no actual bearing on anything official.
@@ -234,3 +236,9 @@ Generic structures for algorithms, i.e.:
 * generic npc
 * pushable attribute for npcs
 * npcs inherit from walkabout
+
+= References
+
+  * http://gamedevelopment.tutsplus.com/articles/how-to-build-a-jrpg-a-primer-for-game-developers--gamedev-6676
+  * http://en.wikipedia.org/wiki/Game_design_document
+
