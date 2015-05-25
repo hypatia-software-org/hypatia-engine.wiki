@@ -1,13 +1,15 @@
-= High Level Software Design Document (HLSDD)
+= Introduction
+
+== Purpose
 
 [quote,'http://en.wikipedia.org/wiki/High-level_design[High Level Design on Wikipedia]']
 ____
 High-level design provides an overview of an entire system, identifying all its elements at some level of abstraction. This contrasts with Low level Design which exposes the detailed design of each of these elements.
 ____
 
-= Introduction
+The purpose of this _high level software design document_ is to enumerate all of the features and requirements of Hypatia Engine. It will be used for creating the API documentation as the next step, thereafter code is written modeled after the API.
 
-== Background
+== Background, Scope
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
 ____
@@ -23,7 +25,7 @@ ____
 
 Hypatia Engine is a 2D game engine. Hypatia Engine is primarily for creating 2D top-down action RPGs. The project was started with _Zelda: Oracle of Ages_, _Zelda: Oracle of Seasons_, _Land of Ys_, _Yume Nikki_, and _Crystalis_ in mind. Some aspects and terminology are borrowed from link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE]. It will also be used to create the _Hypatia Game_.
 
-Hypatia Engine is meant to be for everyone, as a contribution to society, with no strings attached, commercial or otherwise. I have chosen the MIT license for this purpose. Hypatia Engine must function well across Python 2.7.x, Python 3.x, and all major operating systems (BSD, Linux, Windows, Mac). Hypatia Engine primarily focuses development on BSD/FreeBSD.
+Hypatia Engine is meant to be for everyone, as a contribution to society, with no strings attached, commercial or otherwise. I have chosen the MIT license for this purpose. Hypatia Engine must function well across Python 2.7.x, Python 3.x, and all major operating systems (BSD, Linux, Windows, Mac, Android [really, wherever Pygame runs]). Hypatia Engine primarily focuses development on BSD/FreeBSD.
 
 Hypatia Engine is supposed to nostalgically emulate the experience of older console/handheld top-down 2D action RPGs, without any of the old restrictions. Hypatia Engine is meant to be exceeding simple, to both a programming developer through the Python API or through the suite of GUI-oriented tools which used the aformentioned API, for the layuser.
 
@@ -35,6 +37,7 @@ Hypatia Engine has advantages over other game engine systems because it is speci
 ____
 This section should outline the technical manifestation of the system requirements, and list the goals your design is intended to achieve. 
 ____
+
 
 = Architecture
 
@@ -59,7 +62,8 @@ The system is client based, possibly local/no-net multiplayer support and featur
 Hypatia Engine should run on whichever OS, with whatever version of software  PyGame can. A focus on Python 2.7.x and Python 3.x. Focus on the following operating systems, in this order:
 
   - FreeBSD
-  - Linux
+  - Android
+  - Other Linux
   - Windows
   - Mac
 
@@ -271,8 +275,6 @@ ____
 ____
 If applicable, list documents, publications, books and other information sources that your readers may find useful when trying to understand the full implications of your design. 
 ____
-
-= References, Sources
 
 References and sources used while creating this document:
 
