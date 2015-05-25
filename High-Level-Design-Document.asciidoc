@@ -9,6 +9,8 @@ ____
 
 The purpose of this _high level software design document_ is to enumerate all of the features and requirements of Hypatia Engine. It will be used for creating the API documentation as the next step, thereafter code is written modeled after the API.
 
+This document is also affected by the link:Game-Design-Document[], since Hypatia Engine is supposed to _at least_ support all of the requirements therein. Hypatia Engine will be the engine used in the Hypatia Game, which will also double as a demo for Hypatia Engine.
+
 == Background, Scope
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
