@@ -319,23 +319,26 @@ ____
 Most systems deal with external data stored in files, the majority of these notably configuration files and imported or exported data files. The files should be listed, as well as which module reads/writes them, at what instances and for what purpose. This section should give the name, or a detailed description, of the file formats. 
 ____
 
-== Code
+== Architectural Strategies/Code
 
-=== Introduction
+=== Purpose
 
-[quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
-____
-Should mention any special considerations that led to this specific design, or that should be kept in mind while implementing it. It has to include general comments about the code in addition to notes that do not fit in any specific sub- section. 
-____
+The purpose of _architectural stratagies_ is to:
 
-=== Modules
+  * Define any special considerations that led to specific design
+  * general comments about code, notes that do not fit into any specific sub-section
+  * Describe any design decisions and/or statagies that affect the overall organization of the system and its higher-level structures
+  * Did any of the design requirements necessitate a particular approach?
+  * UML System Use Case diagrams constituting a high-level use case view to explain or justify approach. Use only diagrams which depict significant, central functionality of the system, or that have architectural impact, such as:
 
-[quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
-____
-A general description of each module and where it fits in the global picture. There should be a description of what each module is responsible for, what inputs it takes, where it takes these from, what format they are in, and what method it uses to take these inputs (TCP, read from a file, a pipe, direct function call…) The same description should appear for outputs: what outputs each module produces, where these outputs go, in what format, using what method. This section should also specify the following: what other modules each module uses and for what purpose; what non-trivial algorithm each module uses; what non-trivial data structures it uses and for what purpose. 
-____
+    ** database
+    ** communication (e.g., between components)
+    ** expansions/upgrades
+    ** data management; are data items being transferred between subsystems or imported into/exported from your application tagged with a format version number in case future releases of the application change the transmission format?
 
-==== State Management (State Stack)
+These are not necessarily things that you should do, but it gives an example of the type of "design decisions" that belong in this section.  Each decision should be accompanied by the reason it was taken.
+
+=== State Management (State Stack)
 
 You can think of a game having several states, such as a JRPG:
 
@@ -359,7 +362,7 @@ Managing the game state. A game loop--calling an update function every frame. An
 
 So the main loop needs a _state machine_ for performing a series of updates depending upon the game state (e.g., menu, world map) and handing off the new state of the game state (the new updated data) to the renderer.
 
-===== State Stack
+==== State Stack
 
 The game's main loop will refer to the state stack's update() method, which runs the update() method of the _game state_ instance contained in the stack array's zeroth element.
 
@@ -371,6 +374,31 @@ The StateStack has the folowing methods:
   * pop_off_head(): delete the zeroth element, remove the zeroth element reference to a game state object
   * append_head(): add a game state at the zeroth element (pushing all the other elements down by one, we don't lose any data), this is basically list.insert(0, ...)
   * render(): render the stack's head game state (gamestate.render())
+
+=== Modules/High Level Component View
+
+==== Purpose
+
+The _modules/high level component view_ has the responsibilities of:
+
+  ** Describing the logical divisions made in the project, e.g., GUI, sprites, audio.
+  ** Which design requirements go to which components or subsystems and why?
+  ** Describing the purpose/role of each component. Don't use too much detail about the components themselves.
+  ** describe each components inputs
+
+    *** where it receives said inputs
+    *** format the inputs are in
+    *** methods used for input, e.g., read from a file, direct funtion call
+
+  ** describe each component's outputs
+
+    *** which outputs it produces
+    *** where does output go
+    *** format of output
+    *** what format used for output
+
+  ** describe what modules each module/component uses and why
+  ** specify which non-trivial algorithms and data structures each module uses and why
 
 ==== Internal Functions
 
@@ -485,6 +513,7 @@ Must contain the lists of both the standards the system should conform to and th
 ____
 
   * link:https://www.python.org/dev/peps/pep-0008/[PEP8]
+  * link:http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html[Google-style Docstrings]
 
 == Interoperability with other systems
 
@@ -541,6 +570,7 @@ If applicable, list documents, publications, books and other information sources
 ____
 
   * link:http://gamedevelopment.tutsplus.com/articles/how-to-build-a-jrpg-a-primer-for-game-developers--gamedev-6676[How to Build a JRPG: A Primer for Game Developers]
+  * link:http://www.reddit.com/r/Python/comments/2ak14j/made_my_first_android_app_in_under_5_hours_using/civxp7c[A reddit post about Pygame for Android]
 
 These items were of specific aid to the concept of this document:
 
