@@ -1,44 +1,79 @@
 = Introduction
 
-== Purpose
+== Document Scope/Purpose
+
+[quote,'http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue Design Template]']
+____
+Here you should describe what the purpose of this document is, and what it is not (e.g. it does not describe how a user uses the system.)  No-one likes to have to read a few pages to figure out if they're looking at the right document.
+____
 
 [quote,'http://en.wikipedia.org/wiki/High-level_design[High Level Design on Wikipedia]']
 ____
 High-level design provides an overview of an entire system, identifying all its elements at some level of abstraction. This contrasts with Low level Design which exposes the detailed design of each of these elements.
 ____
 
-The purpose of this _high level software design document_ is to enumerate all of the features and requirements of Hypatia Engine. It will be used for creating the API documentation as the next step, thereafter code is written modeled after the API.
+This document ("High Level Design Document") serves the following purposes:
 
-This document is also affected by the link:Game-Design-Document[], since Hypatia Engine is supposed to _at least_ support all of the requirements therein. Hypatia Engine will be the engine used in the Hypatia Game, which will also double as a demo for Hypatia Engine.
+  * Translating the requirements therein link:Game-Design-Document[] into general-purpose requirements that suits the mission, particularities, and requirements of Hypatia Engine
+  * To enumerate all of the features and requirements of Hypatia Engine
+  * This document will be used as a model for the Hypatia Engine Api Document (or _documents_). The API Document is written before the code.
+  * This document will describe the complex data models and techniques required, i.e., architectures, that are features of this system
+  * Hypatia Engine will be the game engine used in the Hypatia game, which will also double as a demo for Hypatia Engine
 
-== Background, Scope
+== Intended Audience
 
-[quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
+[quote,'http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue Design Template]']
 ____
-A well-written background should not cover more than a single page. As it is the opening section of your design document, the background must refer to the following questions:
-
-  * What the new system is
-  * The social and technological environment in which the system will function
-  * Its advantages over older systems
-  * Who the potential users are, and how they will benefit from it
-
-Although some of these points were probably discussed at length elsewhere, their brief mention in the background is invaluable to the clarity and effectiveness of your document. 
+This section should describe the stakeholders you are targeting this document at.  This is another way to let people quickly discover whether they're reading the wrong document.
 ____
 
-Hypatia Engine is a 2D game engine. Hypatia Engine is primarily for creating 2D top-down action RPGs. The project was started with _Zelda: Oracle of Ages_, _Zelda: Oracle of Seasons_, _Land of Ys_, _Yume Nikki_, and _Crystalis_ in mind. Some aspects and terminology are borrowed from link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE]. It will also be used to create the _Hypatia Game_.
+Hypatia Engine is for everyone, no strings attached. Hypatia Engine is a permissively licensed contribution to society, aimed to be highly accessible for users of any platform. Because of this philosophy, Hypatia Engine must ensure:
 
-Hypatia Engine is meant to be for everyone, as a contribution to society, with no strings attached, commercial or otherwise. I have chosen the MIT license for this purpose. Hypatia Engine must function well across Python 2.7.x, Python 3.x, and all major operating systems (BSD, Linux, Windows, Mac, Android [really, wherever Pygame runs]). Hypatia Engine primarily focuses development on BSD/FreeBSD.
+  * Functionality across operating systems (priority in respective order): FreeBSD, Android, Other Linux, Mac, and Windows
+  * Superb documentation and lessons
+  * Python 2.7.x and Python 3.x
+
+More specifically, Hypatia Engine is aimed at:
+
+  * People who desire to create a 2D sprite and tile based game, which calls back to old console games, but with modern capabilities
+  * People who want to use Hypatia Engine in inventive ways
+  * Ourselves, as it will be used for making Hypatia the game. Which also doubles as our demo for Hypatia Engine.
+  * Seasoned programmers, novice programmers alike
+  * Seasoned gamedevs, novice gamedevs alike
+  * Learners in general
+  * Primarily people who want to create 2D top-down action RPGs, e.g., _Zelda: Oracle of Ages_, _Zelda: Oracle of Seasons_, _Land of Ys_, _Yume Nikki_, and _Crystalis_
+
+== Overview
+
+[quote,'http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue Design Template]']
+____
+What is it that you're building? Cross references or links to other documents may be relevant. This is a non-technical overview to provide the right context for understanding the following technical sections.
+____
+
+Hypatia Engine is a 2D game engine. Hypatia Engine is primarily for creating 2D top-down action RPGs. The project was started with _Zelda: Oracle of Ages_, _Zelda: Oracle of Seasons_, _Land of Ys_, _Yume Nikki_, and _Crystalis_ in mind. It will also be used to create the _Hypatia Game_.
 
 Hypatia Engine is supposed to nostalgically emulate the experience of older console/handheld top-down 2D action RPGs, without any of the old restrictions. Hypatia Engine is meant to be exceeding simple, to both a programming developer through the Python API or through the suite of GUI-oriented tools which used the aformentioned API, for the layuser.
 
+=== Advantages
+
 Hypatia Engine has advantages over other game engine systems because it is specifically streamlined for a particular style of gameplay. It is also coupled with an official game as a great example of its capabilities. Hypatia Engine will be thoroughly documented, with lots of tutorials/videos/wiki articles, etc.
 
-== Design Goals
+== Design Goals (Goals and Guidelines)
+
+[quote,'http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue Design Template]']
+____
+You may adopt either of these two formats:
+
+  * Describe the goals and guiding principles ("philosophy") used to design the software, and that affect the architecture and high-level design. Describe the reason for their desirability (if possible, in relation to requirements), unless they are trivially obvious.
+  * Identify the software requirements and objectives that have a significant impact on the architecture, for example as a bullet list of single line items.
+____
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
 ____
 This section should outline the technical manifestation of the system requirements, and list the goals your design is intended to achieve. 
 ____
+
+Some aspects and terminology are borrowed from link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE].
 
 Hypatia Engine is a 2D adventure game engine. Hypatia Engine can be used entirely as a framework, but it also has helpful applications for building a Hypatia Engine project.
 
@@ -495,6 +530,9 @@ ____
 List all the technical terms, concepts and acronyms that appear in the document or that are relevant to it, for the sake of the uninformed reader. The explanation of each term/concept/acronym should not exceed 4 lines. People will thank you for not having to spend hours on looking up unfamiliar terminology.
 ____
 
+
+Some aspects and terminology are borrowed from link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE].
+
 == Bibliography
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
@@ -510,4 +548,5 @@ These items were of specific aid to the concept of this document:
   * link:http://www.atilim.edu.tr/~dmishra/se112/sdd_template.pdf[Software Design Document (SDD) Template]
   * link:http://en.wikipedia.org/wiki/Software_design_document[Software Design Document - Wikipedia]
   * link:http://en.wikipedia.org/wiki/Game_design_document[Game Design Document - Wikipedia]
+  * link:http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue University Design Template]
 
