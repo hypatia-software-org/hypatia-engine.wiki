@@ -7,10 +7,12 @@ ____
 Here you should describe what the purpose of this document is, and what it is not (e.g. it does not describe how a user uses the system.)  No-one likes to have to read a few pages to figure out if they're looking at the right document.
 ____
 
+
 [quote,'http://en.wikipedia.org/wiki/High-level_design[High Level Design on Wikipedia]']
 ____
 High-level design provides an overview of an entire system, identifying all its elements at some level of abstraction. This contrasts with Low level Design which exposes the detailed design of each of these elements.
 ____
+
 
 This document ("High Level Design Document") serves the following purposes:
 
