@@ -216,7 +216,7 @@ Hypatia Engine consists of the following components (if an item links to a wiki 
     ** Amazing, consistent docstrings
     ** Wiki should centralize all this info and media
 
-These items need to be sorted to the above megalist:
+=== These items need to be sorted to the above megalist:
 
   * destructible environments, entities, everything
   * installer; should come many forms, any type of installation should be very easy
