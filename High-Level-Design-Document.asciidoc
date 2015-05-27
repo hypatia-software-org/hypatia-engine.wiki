@@ -555,8 +555,6 @@ Some aspects and terminology are borrowed from link:http://rpg.hamsterrepublic.c
 
 Walkabout::
   A walkabout is a series of pictures (sprites) used for entities which can _walk about_ the map, e.g., heroes, NPCs. It specifically refers to pictures which illustrate an entity facing different directions, or performating actions in any of said directions.
-Tilemap::
-  This should be defined...
 NPC::
   A player that isn't representing the/a human.
 Entity::
