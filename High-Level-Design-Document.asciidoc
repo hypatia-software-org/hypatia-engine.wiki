@@ -414,6 +414,13 @@ This section should be repeated for each module description - a comprehensive li
   * If the software has a layer structure, or some other inner partitioning, then to which part or layer this function belongs (this information should be evident from the naming convention).
 ____
 
+=== High Level Deployment View
+
+[quote,'http://webcache.googleusercontent.com/search?q=cache:1rTEwgpQg5UJ:https://www.cs.purdue.edu/homes/cs307/ExampleDocs/DesignTemplate_Fall08.doc+&cd=2&hl=en&ct=clnk&gl=us[Perdue Design Template]']
+____
+Use a UML Deployment diagram to describe any logical divisions that you have made in your project for deployment (e.g. server, client).  As with all views, you should also provide a description and rationale excepted for the trivially obvious.
+____
+
 === Interfaces
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
@@ -446,10 +453,6 @@ ____
 
 == Installation
 
-[quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
-____
-Yet another section that most designs ignore. It should explain how the system is installed, who can perform the installation (i.e., does it require some special skills, or can it be done by anyone?), what resources are needed for a successful installation, what medium would be used for the installation (e.g., a CD, download modules over the Internet, etc.), what user interface would be used during the installation (e.g., a Unix shell script, a Windows-like install UI, etc.), whether or not the installation would require a serial number. An important detail to include here is whether or not you allow several installations to co-exist on the same machine or LAN. 
-____
 
 == Licensing
 
