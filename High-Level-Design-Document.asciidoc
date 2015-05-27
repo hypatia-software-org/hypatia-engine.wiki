@@ -392,7 +392,11 @@ The _modules/high level component view_ has the responsibilities of:
   ** describe what modules each module/component uses and why
   ** specify which non-trivial algorithms and data structures each module uses and why
 
-==== Internal Functions
+==== Module name
+
+A component/module.
+
+===== Internal Functions
 
 [quote,'http://www.bitformation.com/art/sample_sw_design_doc.html[bitInformation Consulting - Sample Software Design Document]']
 ____
