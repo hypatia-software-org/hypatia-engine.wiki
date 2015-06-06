@@ -11,7 +11,7 @@ Here are some links for people checking out _Hypatia_ for the first time:
 image:https://github.com/lillian-lemmer/hypatia/raw/master/media/logo/logo%20(185x46).png[Hypatia]
 
   * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
-  * link:Author[Hypatia author's bio and contact info]
+  * link:About-the-Author[Hypatia author's bio and contact info]
 
 == For more support
 
