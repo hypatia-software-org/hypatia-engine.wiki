@@ -4,6 +4,8 @@ link:Screenshots-and-Recordings[See more screenshots!]
 
 = Hypatia Wiki Home
 
+image:https://github.com/lillian-lemmer/hypatia/raw/master/media/logo/logo%20(397x92).png[Hypatia]
+
 This is the home page of the Hypatia wiki.
 
 == About Hypatia
