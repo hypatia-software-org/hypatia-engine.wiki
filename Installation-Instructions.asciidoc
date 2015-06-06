@@ -16,30 +16,36 @@ Tested on FreeBSD 10.1-RELEASE.
 
 == Python 2.7
 
-[source]
-.Install Python 2.7.x, pip, pygame, pillow, and pyganim:
+Install Python 2.7.x, pip, pygame, pillow, and pyganim.
+
+[source,tcsh]
+.Run with +sudo+ or as +root+:
 ----
-$ sudo pkg install python27 py27-pip py27-game
-$ sudo pip install pillow pyganim
+pkg install python27 py27-pip py27-game
+pip install pillow pyganim
 ----
 
 = Ubuntu
 
 == Python 2.7
 
-[source]
-.Install pygame, pip, pyganim, and pillow:
+Install pygame, pip, pyganim, and pillow.
+
+[source,bash]
+.Run with +sudo+ or as +root+:
 ----
-$ sudo apt-get install python-pygame python-pip 
-$ sudo pip install pyganim Pillow
+apt-get install python-pygame python-pip
+pip install pyganim Pillow
 ----
 
 = Linuxmint x64
 
 == Python 2.7
 
+Install pygame, pyganim, PIL
+
 [source]
-.Install pygame, pyganim, PIL
+.Run with +sudo+ or as +root+:
 ----
 $ sudo apt-get install python-pygame
 $ sudo pip install pyganim PIL
@@ -75,7 +81,10 @@ http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame
 
 I happen to had to use a backup laptop: Windows 7 x64 with Python 2.7 x86. Here's what I did:
 
+[source,batch]
+.Install the pygame whl, pyganim, and pillow
 ----
-> C:\Python27\Scripts\pip.exe install -r pygame€‘1.9.2a0â€‘cp27â€‘noneâ€‘win32.whl
-> C:\Python27\Scripts\pip.exe install pyganim pillow
+C:\Python27\Scripts\pip.exe install -r pygame€‘1.9.2a0â€‘cp27â€‘noneâ€‘win32.whl
+C:\Python27\Scripts\pip.exe install pyganim pillow
 ----
+
