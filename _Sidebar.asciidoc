@@ -1,11 +1,7 @@
-= Project Abstract
-
-  * link:High-Level-Design-Document[]
-  * link:Game-Design-Document[]
-
-= User Resources
+= At-a-glance
 
   * link:Installation-Instructions[]
   * link:Support[]
   * link:Recommended-Development-Tools[]
+  * link:About-the-Author[]
 
