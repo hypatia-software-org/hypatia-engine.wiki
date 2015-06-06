@@ -2,22 +2,32 @@ image:http://i.imgur.com/9Rka0Cj.png["a 0.2.0 nightly"]
 
 link:Screenshots-and-Recordings[See more screenshots!]
 
-= Contacting, following Lillian:
+= Hypatia Wiki Home
 
- * Nickname "Lillian" on link:http://irc.lillian.link/[irc.lillian.link]; always in official hypatia IRC channel (#hypatia)
- * link:https://twitter.com/LilyLemmer[Lily's Twitter]
- * http://lilyscode.tumblr.com[Lily's Tumblr (Code Blog)]
- * lillian.lynn.lemmer@gmail.com
+This is the home page of the Hypatia wiki.
 
-= Important documents for Hypatia Engine development
+== About Hypatia
 
-* link:High-Level-Design-Document[]
-* link:Game-Design-Document[]
+link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
 
-= Game Creators: Before you get started:
+=== The Author
 
-* link:https://github.com/lillian-lemmer/hypatia-engine#cross-platform-2d-tile-based-game-engine[Github Project README]
-* link:Platform-Support[]
-* link:Recommended-Development-Tools[]
-* link:Installation-Instructions[]
+Lillian Lemmer used to make RPG games through link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE] when she was a little girl, it's what got her into programming. Hypatia is her way of giving back.
+
+Loves:
+
+  * Habenaros
+  * 2D games, especially retro games, e.g., NES, N64, Sega, Game Boy Color.
+
+.Contacting Lillian
+IRC::
+    __Lillian__ on link:http://irc.lillian.link/[irc.lillian.link] or __irc.freenode.net__.
+Twitter::
+  link:https://twitter.com/LilyLemmer[Lily's Twitter]
+Email::
+  lillian.lynn.lemmer@gmail.com
+
+== For more support
+
+There's an official IRC channel! +#hypatia+ is the official IRC channel, on link:http://irc.lillian.link[irc.lillian.link] (the author's IRC server).
 
