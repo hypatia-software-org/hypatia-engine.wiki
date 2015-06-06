@@ -1,0 +1,19 @@
+= The Author (Lillian Lemmer)
+
+Lillian Lemmer is the author of Hypatia. It's her baby. She wrote this wiki. She did the programming, the architecture, artwork (except the tilesheet), and really _all aspects_ of Hypatia; developed from the bottom of her heart as a labor of love.
+
+When she was little, Lily used to make RPG games through link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE]. OHRRPGCE ignited her interest of programming. This project is meant to bring those contributions full circle, to give back to the community which has given so much to me.
+
+.Contacting Lillian
+IRC::
+    _Lillian_ on link:http://irc.lillian.link/[irc.lillian.link] or _irc.freenode.net_.
+Twitter::
+  link:https://twitter.com/LilyLemmer[Lily's Twitter]
+Email::
+  lillian.lynn.lemmer@gmail.com
+
+Lillian Loves:
+
+  * Habenaros
+  * 2D games, especially retro games, e.g., NES, N64, Sega, Game Boy Color.
+

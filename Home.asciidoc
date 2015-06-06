@@ -8,24 +8,8 @@ This is the home page of the Hypatia wiki.
 
 == About Hypatia
 
-link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
-
-=== The Author
-
-Lillian Lemmer used to make RPG games through link:http://rpg.hamsterrepublic.com/ohrrpgce/Main_Page[OHRRPGCE] when she was a little girl, it's what got her into programming. Hypatia is her way of giving back.
-
-Loves:
-
-  * Habenaros
-  * 2D games, especially retro games, e.g., NES, N64, Sega, Game Boy Color.
-
-.Contacting Lillian
-IRC::
-    __Lillian__ on link:http://irc.lillian.link/[irc.lillian.link] or __irc.freenode.net__.
-Twitter::
-  link:https://twitter.com/LilyLemmer[Lily's Twitter]
-Email::
-  lillian.lynn.lemmer@gmail.com
+  * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
+  * link:Author[Hypatia author's bio and contact info]
 
 == For more support
 
