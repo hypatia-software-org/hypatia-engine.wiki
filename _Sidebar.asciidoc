@@ -1,7 +1,13 @@
+link:Home[]
+
 = At-a-glance
 
   * link:Installation-Instructions[]
   * link:Support[]
   * link:Recommended-Development-Tools[]
   * link:About-the-Author[]
+
+= Contact
+
+Errors in the wiki? Comments or suggestions? Please email me at lillian.lynn.lemmer@gmail.com.
 
