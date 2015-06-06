@@ -4,8 +4,8 @@ Below are tested installation instructions for the following dependencies:
   * PIL (Python 2.7) or Pillow (Python 3.4)
   * Pyganim
 
-To install the Python package for Hypatia itself, change to the root of the Hypatia project directory and run:
-
+[source]
+.Change to Hypatia project root and run the package setup installer:
 ----
 $ sudo setup.py install
 ----
@@ -16,6 +16,8 @@ Tested on FreeBSD 10.1-RELEASE.
 
 == Python 2.7
 
+[source]
+.Install Python 2.7.x, pip, pygame, pillow, and pyganim:
 ----
 $ sudo pkg install python27 py27-pip py27-game
 $ sudo pip install pillow pyganim
@@ -25,6 +27,8 @@ $ sudo pip install pillow pyganim
 
 == Python 2.7
 
+[source]
+.Install pygame, pip, pyganim, and pillow:
 ----
 $ sudo apt-get install python-pygame python-pip 
 $ sudo pip install pyganim Pillow
@@ -34,6 +38,8 @@ $ sudo pip install pyganim Pillow
 
 == Python 2.7
 
+[source]
+.Install pygame, pyganim, PIL
 ----
 $ sudo apt-get install python-pygame
 $ sudo pip install pyganim PIL
@@ -41,22 +47,26 @@ $ sudo pip install pyganim PIL
 
 == Python 3.4
 
+Save the following script as +install.sh+, then +chmod +x install.sh+ and +sudo ./install+.
+
+[source,bash]
+.This shell script installs all of the dependencies required:
 ----
 # install depends
-$ sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
-       libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev\
-       libsdl-gfx1.2-dev libsdl-net1.2-dev libsdl-image1.2-dev\
-       libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
-       libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
-       libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
-       libportmidi-dev libsmpeg-dev
-$ sudo pip3 install Image pyganim
+sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
+     libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev\
+     libsdl-gfx1.2-dev libsdl-net1.2-dev libsdl-image1.2-dev\
+     libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
+     libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
+     libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
+     libportmidi-dev libsmpeg-dev
+sudo pip3 install Image pyganim
 
 # compile pygame
-$ hg clone https://bitbucket.org/pygame/pygame
-$ cd pygame
-$ python3 setup.py build
-$ sudo python3 setup.py install
+hg clone https://bitbucket.org/pygame/pygame
+cd pygame
+python3 setup.py build
+sudo python3 setup.py install
 ----
 
 = Windows
@@ -66,6 +76,6 @@ http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame
 I happen to had to use a backup laptop: Windows 7 x64 with Python 2.7 x86. Here's what I did:
 
 ----
-> C:\Python27\Scripts\pip.exe install -r pygame‑1.9.2a0‑cp27‑none‑win32.whl
+> C:\Python27\Scripts\pip.exe install -r pygame��1.9.2a0‑cp27‑none‑win32.whl
 > C:\Python27\Scripts\pip.exe install pyganim pillow
 ----
