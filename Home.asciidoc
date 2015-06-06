@@ -9,7 +9,7 @@ Here are some links for people checking out _Hypatia_ for the first time:
 == About Hypatia
 
   * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
-  * link:About-the-Author[Hypatia author's bio and contact info]
+  * link:About-the-Creator[Hypatia creator's bio and contact info]
 
 == For more support
 

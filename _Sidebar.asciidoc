@@ -5,7 +5,7 @@ link:Home[]
   * link:Installation-Instructions[]
   * link:Support[]
   * link:Recommended-Development-Tools[]
-  * link:About-the-Author[]
+  * link:About-the-Creator[]
 
 = Contact
 
