@@ -1,12 +1,10 @@
-image:http://i.imgur.com/9Rka0Cj.png["a 0.2.0 nightly"]
-
-link:Screenshots-and-Recordings[See more screenshots!]
-
-= Hypatia Wiki Home
-
 image:https://github.com/lillian-lemmer/hypatia/raw/master/media/logo/logo%20(397x92).png[Hypatia]
 
 This is the home page of the Hypatia wiki.
+
+Here are some links for people checking out _Hypatia_ for the first time:
+
+  * link:Screenshots-and-Recordings[See some screenshots!]
 
 == About Hypatia
 
