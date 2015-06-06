@@ -47,8 +47,8 @@ Install pygame, pyganim, PIL
 [source]
 .Run with +sudo+ or as +root+:
 ----
-$ sudo apt-get install python-pygame
-$ sudo pip install pyganim PIL
+apt-get install python-pygame
+pip install pyganim PIL
 ----
 
 == Python 3.4
