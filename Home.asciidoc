@@ -1,4 +1,4 @@
-image:https://github.com/lillian-lemmer/hypatia/raw/master/media/logo/logo%20(397x92).png[Hypatia]
+image:http://i.imgur.com/9Rka0Cj.png[Hypatia Engine 0.2.0 nightly]
 
 This is the home page of the Hypatia wiki.
 
@@ -7,6 +7,8 @@ Here are some links for people checking out _Hypatia_ for the first time:
   * link:Screenshots-and-Recordings[See some screenshots!]
 
 == About Hypatia
+
+image:https://github.com/lillian-lemmer/hypatia/raw/master/media/logo/logo%20(185x46).png[Hypatia]
 
   * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
   * link:Author[Hypatia author's bio and contact info]
