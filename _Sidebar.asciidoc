@@ -7,6 +7,10 @@ link:Home[]
   * link:Recommended-Development-Tools[]
   * link:About-the-Creator[]
 
+= Artists
+
+  * link:Walkabout-Sprites[]
+
 = Contact
 
 Errors in the wiki? Comments or suggestions? Please email me at lillian.lynn.lemmer@gmail.com.
