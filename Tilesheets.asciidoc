@@ -26,6 +26,7 @@ tile_height=16
 The above tells Hypatia to interpret +tilesheet.png+ as consisting of 16x16 pixel partitions. Think of this as defining the cell size for a grid. Finally, each tile has a number associated to it. The topleft tile is 0. The tile IDs are read left-to-right, top-to-bottom, like this:
 
 .How a tilemap is divided and enumerated
+[cols="3"]
 |===
 |0
 |1
