@@ -1,0 +1,58 @@
+== What is a Tilesheet?
+
+IMPORTANT: You should be familiar with the concept of link:http://en.wikipedia.org/wiki/Tile_engine[tile engines].
+
+A tilesheet is an image that acts as source of graphical tiles for drawing a tilemap.
+
+Hypatia stores tilesheets at +resources/tilesheets/+ (relative to the script's working directory) in zip archives. Each tilesheet zip archive has two files: +tilesheet.png+ and +tilesheet.ini+.
+
++tilesheet.png+ is the source of graphical tiles. +tilesheet.ini+ describes +tilesheet.png+ to Hypatia.
+
+I highly recommend taking a look at +examples/resources/tilesheets+ to get a general idea of building tilesheets for Hypatia.
+
+== tilesheet.ini
+
+Currently tilesheet.ini has two sections: +[meta]+ and +[flags]+.
+
+Here is how meta is used:
+
+[source,ini]
+----
+[meta]
+tile_width=16
+tile_height=16
+----
+
+The above tells Hypatia to interpret +tilesheet.png+ as consisting of 16x16 pixel partitions. Think of this as defining the cell size for a grid. Finally, each tile has a number associated to it. The topleft tile is 0. The tile IDs are read left-to-right, top-to-bottom, like this:
+
+.How a tilemap is divided and enumerated
+|===
+|0
+|1
+|2
+
+|3
+|4
+|5
+
+|6
+|7
+|8
+|===
+
+It's handy to have these numbers, because this allows us to assign +[flags]+ to tiles by their respective ID.
+
+Here's an example of making tiles 0 and 8 impassable/solid to players with the +impass_all+ flag:
+
+[source,ini]
+----
+[flags]
+# a description for tile 0
+0=impass_all
+
+# a description for tile 8
+8=impass_all
+----
+
+As of writing this, +impass_all+ is the only flag demonstratable in the +example/game.py+ demo.
+
