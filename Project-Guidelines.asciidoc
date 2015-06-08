@@ -1,7 +1,5 @@
 Hello, Lillian here, I'd like to enumerate some of the important project guidelines, e.g., style, project management.
 
-This document also sort of doubles as a mission statement.
-
 == Repository Guidelines
 
 I use this guide for my git brnaching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_].
@@ -45,4 +43,8 @@ Demo must keep up-to-date and show off all the features of the system.
   * Physical gifts--amazon wishlist a great idea
   * No begging for donations; no guilt tripping
   * Don't expect or demand anyone to donate, ever.
+
+== Marketing, online presence
+
+  * We should make a subreddit for Hypatia. This could also doube as a resource dump.
 
