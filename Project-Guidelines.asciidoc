@@ -17,6 +17,12 @@ I use this guide for my git brnaching model: link:http://nvie.com/posts/a-succes
     ** GIFs, webm
     ** Screenshots
 
+  * All document source in ASCIIDoc
+
+    ** Wiki
+    ** Readme documents
+    ** Website
+
 == Developer Guidelines
 
 Python style guidelines:

@@ -1,3 +1,6 @@
-I like to use [Aseprite](http://www.aseprite.org/) for sprites.
+Here are the tools I (Lillian) use while developing Hypatia:
 
-I use VIM for editing my source.
+  * VIM
+  * GIMP
+  * ASCIIDoc
+
