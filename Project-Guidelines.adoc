@@ -1,0 +1,17 @@
+Hello, Lillian here, I'd like to enumerate some of the important project guidelines, e.g., style, project management.
+
+I use this guide for my git brnaching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_].
+
+Python style guidelines:
+  * PEP8
+  * Google Docstrings
+  * Everything must have a docstring.
+  * Docstrings must be impressively thorough.
+  * Everything must have a doctest.
+  * All features must be implemented as simply as possible, without diminishing the flexibility required in said feature
+  * More objects. Logical objects. Flexible objects. Extendable objects.
+  * Use functions where appopriate, classes where appropriate.
+  * Everything must have a py.test proof.
+
+Demo must keep up-to-date and show off all the features of the system.
+

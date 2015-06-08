@@ -12,6 +12,10 @@ link:Home[]
   * link:Walkabout-Sprites[]
   * link:Tilesheets[]
 
+= Developers
+
+  * link:Project-Guidelines[]
+
 = Contact
 
 Errors in the wiki? Comments or suggestions? Please email me at lillian.lynn.lemmer@gmail.com.
