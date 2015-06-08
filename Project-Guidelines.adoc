@@ -1,8 +1,28 @@
 Hello, Lillian here, I'd like to enumerate some of the important project guidelines, e.g., style, project management.
 
+This document also sort of doubles as a mission statement.
+
+== Repository Guidelines
+
 I use this guide for my git brnaching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_].
 
+== Documents, Documentation
+
+  * Lots of tutorials
+
+    ** Tutorials for creatives
+    ** Tutorials for developers
+
+  * Lots of media, especially recordings, showing off the engine, tutorials, etc.
+
+    ** YouTube videos
+    ** GIFs, webm
+    ** Screenshots
+
+== Developer Guidelines
+
 Python style guidelines:
+
   * PEP8
   * Google Docstrings
   * Everything must have a docstring.
@@ -14,4 +34,15 @@ Python style guidelines:
   * Everything must have a py.test proof.
 
 Demo must keep up-to-date and show off all the features of the system.
+
+== Fundraising
+
+  * Sell anything-merch
+
+=== Donations
+
+  * Explain how donations help us work
+  * Physical gifts--amazon wishlist a great idea
+  * No begging for donations; no guilt tripping
+  * Don't expect or demand anyone to donate, ever.
 
