@@ -9,9 +9,9 @@ For any platform you need to download Hypatia; you can choose:
 
 Installation notes:
 
-  * link:#freeBSD[Installing Dependencies on FreeBSD]
+  * link:#freebsd[Installing Dependencies on FreeBSD]
   * link:#ubuntu[Installing Dependencies on Ubuntu]
-  * link:#Linuxmint[Installing Dependencies on Linuxmint]
+  * link:#linuxmint[Installing Dependencies on Linuxmint]
 
 == FreeBSD
 
