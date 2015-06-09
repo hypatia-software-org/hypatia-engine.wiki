@@ -14,7 +14,7 @@ Install the dependencies:
 Run this command once you've finished installing dependencies.
 
 ----
-setup.py install
+setup.py install --user
 ----
 
 == FreeBSD

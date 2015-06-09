@@ -3,7 +3,7 @@ link:Home[]
 = At-a-glance
 
   * link:Installation-Instructions[]
-  * link:Support[]
+  * link:Platform-Support[]
   * link:Recommended-Development-Tools[]
   * link:About-the-Creator[]
 
