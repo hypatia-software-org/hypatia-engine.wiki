@@ -29,7 +29,12 @@ Install Python 2.7.x, pip, pygame, pillow, and pyganim.
 .Run with +sudo+ or as +root+:
 ----
 pkg install python27 py27-pip py27-game
-pip install pillow pyganim
+----
+
+[source,tcsh]
+.Run as a normal user:
+----
+pip install --user pillow pyganim
 ----
 
 == Ubuntu
@@ -42,7 +47,12 @@ Install pygame, pip, pyganim, and pillow.
 .Run with +sudo+ or as +root+:
 ----
 apt-get install python-pygame python-pip
-pip install pyganim Pillow
+----
+
+.As a regular user:
+[source,bash]
+----
+pip install --user pyganim Pillow
 ----
 
 == Linuxmint x64
@@ -55,7 +65,12 @@ Install pygame, pyganim, PIL
 .Run with +sudo+ or as +root+:
 ----
 apt-get install python-pygame
-pip install pyganim PIL
+----
+
+[source,bash]
+.Run as a regular user:
+----
+pip install --user pyganim PIL
 ----
 
 === Python 3.4
@@ -73,13 +88,13 @@ sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
      libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
      libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
      libportmidi-dev libsmpeg-dev
-sudo pip3 install Image pyganim
+pip3 install --user Image pyganim
 
 # compile pygame
 hg clone https://bitbucket.org/pygame/pygame
 cd pygame
 python3 setup.py build
-sudo python3 setup.py install
+python3 setup.py install --user
 ----
 
 == Windows 7 (64 bit)
@@ -94,7 +109,7 @@ Open the _command prompt_ and type:
 
 [source,batch]
 ----
-C:\Python34\Scripts\pip.exe install pygame pillow
+C:\Python34\Scripts\pip.exe install pyganim pillow
 ----
 
 === 3. Download a file and enter a command
