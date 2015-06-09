@@ -1,13 +1,20 @@
-Below are tested installation instructions for the following dependencies:
+== Note for ALL platforms
 
-  * Pygame
-  * PIL (Python 2.7) or Pillow (Python 3.4)
-  * Pyganim
+For any platform you need to download Hypatia; you can choose:
 
-[source]
-.Change to Hypatia project root and run the package setup installer:
+  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
+  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
+
+Install the dependencies:
+
+  * link:#FreeBSD[Installing Dependencies on FreeBSD]
+  * link:#Ubuntu[Installing Dependencies on Ubuntu]
+  * link:#Ubuntu[Installing Dependencies on Ubuntu]
+
+Run this command once you've finished installing dependencies.
+
 ----
-$ sudo setup.py install
+setup.py install
 ----
 
 == FreeBSD
@@ -87,7 +94,7 @@ Open the _command prompt_ and type:
 
 [source,batch]
 ----
-C:\Python27\Scripts\pip.exe install pygame pillow
+C:\Python34\Scripts\pip.exe install pygame pillow
 ----
 
 === 3. Download a file and enter a command
@@ -98,17 +105,6 @@ Open a command prompt in the directory which contains the _whl_ file (shift + ri
 
 [source,batch]
 ----
-C:\Python27\Scripts\pip.exe install -r pygame-1.9.2a0-cp34-none-amd64.whl
+C:\Python34\Scripts\pip.exe install -r pygame-1.9.2a0-cp34-none-amd64.whl
 ----
-
-=== 4. Download Hypatia, run examples/game.py
-
-You can download either:
-
-  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
-  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
-
-Extract the directory and run +examples/game.py+ by double clicking it.
-
-You can also run it from the command prompt, by opening a command prompt in the +examples/+ directory and typing +game.py+ into the command prompt.
 
