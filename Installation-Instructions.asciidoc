@@ -10,11 +10,11 @@ Below are tested installation instructions for the following dependencies:
 $ sudo setup.py install
 ----
 
-= FreeBSD
+== FreeBSD
 
 Tested on FreeBSD 10.1-RELEASE.
 
-== Python 2.7
+=== Python 2.7
 
 Install Python 2.7.x, pip, pygame, pillow, and pyganim.
 
@@ -25,9 +25,9 @@ pkg install python27 py27-pip py27-game
 pip install pillow pyganim
 ----
 
-= Ubuntu
+== Ubuntu
 
-== Python 2.7
+=== Python 2.7
 
 Install pygame, pip, pyganim, and pillow.
 
@@ -38,9 +38,9 @@ apt-get install python-pygame python-pip
 pip install pyganim Pillow
 ----
 
-= Linuxmint x64
+== Linuxmint x64
 
-== Python 2.7
+=== Python 2.7
 
 Install pygame, pyganim, PIL
 
@@ -51,7 +51,7 @@ apt-get install python-pygame
 pip install pyganim PIL
 ----
 
-== Python 3.4
+=== Python 3.4
 
 Save the following script as +install.sh+, then +chmod +x install.sh+ and +sudo ./install+.
 
@@ -75,16 +75,40 @@ python3 setup.py build
 sudo python3 setup.py install
 ----
 
-= Windows
+== Windows 7 (64 bit)
 
-http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame
+=== 1. Install Python
 
-I happen to had to use a backup laptop: Windows 7 x64 with Python 2.7 x86. Here's what I did:
+link:https://www.python.org/downloads/[Download the latest version of Python 3.x for Windows], e.g., link:https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi[Python 3.4.3], and install it. The setup defaults of the are fine; you can click _next_ until the wizard finishes.
+
+=== 2. Enter a command to install dependencies
+
+Open the _command prompt_ and type:
 
 [source,batch]
-.Install the pygame whl, pyganim, and pillow
 ----
-C:\Python27\Scripts\pip.exe install -r pygame€‘1.9.2a0â€‘cp27â€‘noneâ€‘win32.whl
-C:\Python27\Scripts\pip.exe install pyganim pillow
+C:\Python27\Scripts\pip.exe install pygame pillow
 ----
+
+=== 3. Download a file and enter a command
+
+Download the appropriate pygame _whl_ file (pygame-1.9.2a0-cp34-none-amd64.whl) from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_].
+
+Open a command prompt in the directory which contains the _whl_ file (shift + right click, choose _open command window here_) and execute this command:
+
+[source,batch]
+----
+C:\Python27\Scripts\pip.exe install -r pygame-1.9.2a0-cp34-none-amd64.whl
+----
+
+=== 4. Download Hypatia, run examples/game.py
+
+You can download either:
+
+  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
+  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
+
+Extract the directory and run +examples/game.py+ by double clicking it.
+
+You can also run it from the command prompt, by opening a command prompt in the +examples/+ directory and typing +game.py+ into the command prompt.
 
