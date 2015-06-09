@@ -1,23 +1,17 @@
 == Note for ALL platforms
 
-For any given supported platform, there should be an associated installation script, which installs Hypatia and its depenencies. This guide just goes a bit more in depth.
+IMPORTANT There should be an installation script for your platform, and you should probably use it.
 
 For any platform you need to download Hypatia; you can choose:
 
   * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
   * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
 
-Install the dependencies:
+Installation notes:
 
   * link:#freeBSD[Installing Dependencies on FreeBSD]
   * link:#ubuntu[Installing Dependencies on Ubuntu]
   * link:#Linuxmint[Installing Dependencies on Linuxmint]
-
-Run this command once you've finished installing dependencies.
-
-----
-setup.py install --user
-----
 
 == FreeBSD
 
@@ -50,6 +44,7 @@ pkg install python27 py27-pip py27-game
 .Run as a normal user:
 ----
 pip install --user pillow pyganim
+./setup.py install --user
 ----
 
 == Ubuntu
@@ -79,6 +74,7 @@ apt-get install python-pygame python-pip
 [source,bash]
 ----
 pip install --user pyganim Pillow
+./setup.py install --user
 ----
 
 == Linuxmint
@@ -108,6 +104,7 @@ apt-get install python-pygame
 .Run as a regular user:
 ----
 pip install --user pyganim PIL
+./setup.py install --user
 ----
 
 === Python 3.4
