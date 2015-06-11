@@ -9,9 +9,10 @@ For any platform you need to download Hypatia; you can choose:
 
 Installation notes:
 
-  * link:#freebsd[Installing Dependencies on FreeBSD]
-  * link:#ubuntu[Installing Dependencies on Ubuntu]
-  * link:#linuxmint[Installing Dependencies on Linuxmint]
+  * link:#freebsd[Installing on FreeBSD]
+  * link:#ubuntu[Installing on Ubuntu]
+  * link:#linuxmint[Installing on Linuxmint]
+  * link:#windows[Installing on Windows]
 
 == FreeBSD
 
@@ -142,7 +143,7 @@ python3 setup.py build
 python3 setup.py install --user
 ----
 
-== Windows 7 (64 bit)
+== Windows
 
 === 1. Install Python
 
