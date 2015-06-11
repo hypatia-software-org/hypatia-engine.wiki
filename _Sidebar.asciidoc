@@ -11,6 +11,7 @@ link:Home[]
 
   * link:Walkabout-Sprites[]
   * link:Tilesheets[]
+  * link:Map-Strings[]
 
 = Developers
 
