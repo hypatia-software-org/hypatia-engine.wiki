@@ -159,7 +159,7 @@ C:\Python34\Scripts\pip.exe install pyganim pillow
 
 === 3. Download a file and enter a command
 
-Download the appropriate pygame _whl_ file (pygame-1.9.2a0-cp34-none-amd64.whl) from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_].
+Download the appropriate pygame _whl_ file (link:http://www.lfd.uci.edu/~gohlke/pythonlibs/68tmfkay/pygame-1.9.2a0-cp34-none-win_amd64.whl[pygame-1.9.2a0-cp34-none-amd64.whl]) from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_].
 
 Open a command prompt in the directory which contains the _whl_ file (shift + right click, choose _open command window here_) and execute this command:
 
