@@ -9,6 +9,7 @@ link:Home[]
 
 = Artists
 
+  * link:Example-Guide[]
   * link:Walkabout-Sprites[]
   * link:Tilesheets[]
   * link:Map-Strings[]

@@ -1,0 +1,8 @@
+This guide shows you how to fiddle with the +example/game.py+ demo game which is supplied with Hypatia to show off the engine's capabilities.
+
+The +example/game.py+ uses the following editable files/resources:
+
+  * the +resources/+ directory, which contains link:Tilesheets[] and link:Walkabout-Sprites[].
+  * map-string.txt: please read link:Map-String[]
+  * npc-say.txt: the NPC will "say" the contents of this file
+
