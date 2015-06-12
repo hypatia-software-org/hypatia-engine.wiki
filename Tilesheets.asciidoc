@@ -48,3 +48,13 @@ Here's an example of making tiles 0 and 8 impassable/solid to players with the +
 
 As of writing this, +impass_all+ is the only flag demonstratable in the +example/game.py+ demo.
 
+== Easy editing
+
+You should keep a GIMP/editable version of your tilemap handy, which has a layer beneath the layer of the tilesheet which is simply a grid/checkerboard whose cells are the tilesheet's tile size. Such as this for a tilesheet whose tile size is 16x16:
+
+image:http://a.imageshack.us/img693/6449/nesscreen.png[16x16 grid]
+
+Here's an example of using it as described:
+
+image:http://i.imgur.com/mW8s02o.png[Editing tilesheet in GIMP]
+
