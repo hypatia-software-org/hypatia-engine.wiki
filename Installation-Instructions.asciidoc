@@ -14,6 +14,8 @@ Installation notes:
   * link:#linuxmint[Installing on Linuxmint]
   * link:#windows[Installing on Windows]
 
+Any of my install scripts or tips revolves around installing _for the user_ and not the system (all users). This means you may have to set a variable for your Python environment for any of this to work.
+
 == FreeBSD
 
 Tested on FreeBSD 10.1-RELEASE.
