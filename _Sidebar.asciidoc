@@ -2,6 +2,7 @@ link:Home[]
 
 = At-a-glance
 
+  * link:Profiles[Hypatia on the Web]: profiles, account, contact info
   * link:Installation-Instructions[]
   * link:Platform-Support[]
   * link:Recommended-Development-Tools[]
