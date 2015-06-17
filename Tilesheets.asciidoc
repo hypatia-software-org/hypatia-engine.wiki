@@ -1,5 +1,7 @@
 == What is a Tilesheet?
 
+NOTE: need to mention stuff about layers; can have an arbitrary # of layers.
+
 IMPORTANT: You should be familiar with the concept of link:http://en.wikipedia.org/wiki/Tile_engine[tile engines].
 
 A tilesheet is an image that acts as source of graphical tiles for drawing a tilemap.
