@@ -10,6 +10,7 @@ The purpose of this document is to enumerate all accounts and profiles associate
   * link:http://lillian-lemmer.github.io/hypatia[Website]
   * link:https://www.bountysource.com/teams/hypatia[Bountysource]
   * link:https://www.facebook.com/HypatiaGameEngine[Facebook]
+  * link:http://hypatiagameengine.tumblr.com/[Tumblr]
 
 == The Author's Profiles and Accounts (Lillian Lemmer)
 

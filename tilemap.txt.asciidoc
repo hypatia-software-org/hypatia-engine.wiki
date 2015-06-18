@@ -1,3 +1,13 @@
+== Purpose
+
+The purpose of this document is to familiarize people, especially non-programmers, on constructing a tilemap for a scene.
+
+== What is tilemap.txt
+
+Every _scene_ contains a _tilemap.txt_. This file tells Hypatia how to draw the map, using tiles from a Tilesheets[tilesheet]. The default example scene +tilemap.txt+ is located at: +resources/scenes/debug/tilemap.txt+.
+
+== Old data
+
 A _map string_ is an ASCII art representation of a _tile map_. There are other ways of representing a _tile map_, through file formats like link:http://gamedevelopment.tutsplus.com/tutorials/parsing-and-rendering-tiled-tmx-format-maps-in-your-own-game-engine--gamedev-3104[Tiled map editor's XML format]. The Hypatia _map string_ method is a condusive way to make complicated tile maps through a text editor.
 
 Here's the default +map-string.txt+ in the demo/example:
