@@ -4,7 +4,9 @@ The purpose of this document is to enumerate all accounts and profiles associate
 
 == Hypatia Profiles and Accounts
 
-  * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+]
+  * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+ Community]
+  * link:https://plus.google.com/113214171124150458923/[Google+ Page]
+  * link:http://www.youtube.com/channel/UCSLJUqd08C1rdnNdihnl81A[YouTube]
   * link:http://lillian-lemmer.github.io/hypatia[Website]
   * link:https://www.bountysource.com/teams/hypatia[Bountysource]
   * link:https://www.facebook.com/HypatiaGameEngine[Facebook]
@@ -24,6 +26,7 @@ The purpose of this document is to enumerate all accounts and profiles associate
   * link:http://lillianlemmer.imgur.com/[Imgur]
   * link:https://soundcloud.com/lillian-lemmer[SoundCloud]
   * link:http://www.last.fm/user/lillianlynn[last.fm]
+  * link:http://www.youtube.com/channel/UCylu3CHOhDTUvU-7-NaC53w[YouTube]
   * Freenode/IRC: lillian
   * Email: lillian.lynn.lemmer@gmail.com
 
