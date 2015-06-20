@@ -13,7 +13,7 @@ link:Home[]
   * link:Nonprogrammer-Guide[]
   * link:Walkabout-Sprites[]
   * link:Tilesheets[]
-  * link:Map-Strings[]
+  * link:tilemap.txt[]
 
 = Developers
 
