@@ -29,6 +29,10 @@ The reality is, you can have sprites for any arbitrary direction or action, e.g.
   * stand_down.gif
   * stand_left.gif
 
+=== What if I just want to use one image?
+
+You can just use one file named +only.gif+!
+
 == What are AnchorPoints and AnchorGroups?
 
 Any GIF animation sprite requires a corresponding +ini+ file. This means +walk_up.gif+ must have a corresponding +walk_up.ini+.
@@ -48,5 +52,5 @@ You define anchor points in an +ini+ file, anchor points are (x, y) pixel coordi
 
 == Find out more!
 
-Checkout the walkabouts included with Hypatia! They are two examples located in +example/resources/walkabouts/+: _hat_ and _debug_. Try messing around with them, and then running +example/game.py+.
+Checkout the walkabouts included with Hypatia! They are two examples located in +resources/walkabouts/+: _hat_ and _debug_. Try messing around with them, and then running +example/game.py+.
 

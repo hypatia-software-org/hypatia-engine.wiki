@@ -14,7 +14,35 @@ I highly recommend taking a look at +examples/resources/tilesheets+ to get a gen
 
 == tilesheet.ini
 
-Currently tilesheet.ini has two sections: +[meta]+ and +[flags]+.
+Here is an example +tilesheet.ini+:
+
+----
+[meta]
+tile_width=16
+tile_height=16
+
+[animations]
+# water highlights
+29=0.5,37
+37=0.5,29
+
+# torch
+60=0.25,61
+61=0.25,60
+
+[animate_effect]
+21=cycle
+
+[flags]
+# walls
+0=impass_all
+1=impass_all
+2=impass_all
+----
+
+The ini file is broken up into four +[sections]+: +[meta]+, +[animations]+, +[animate_effect]+, and +[flags]+.
+
+=== [meta]
 
 Here is how meta is used:
 
@@ -25,7 +53,7 @@ tile_width=16
 tile_height=16
 ----
 
-The above tells Hypatia to interpret +tilesheet.png+ as consisting of 16x16 pixel partitions. Think of this as defining the cell size for a grid. Finally, each tile has a number associated to it. The topleft tile is 0. The tile IDs are read left-to-right, top-to-bottom, like this:
+The above tells Hypatia to interpret +tilesheet.png+ as consisting of 16x16 tiles. Hypatia associates a number with each tile, this is how it assigns numbers:
 
 [format="csv"]
 |===
@@ -34,7 +62,35 @@ The above tells Hypatia to interpret +tilesheet.png+ as consisting of 16x16 pixe
 6,7,8
 |===
 
-It's handy to have these numbers, because this allows us to assign +[flags]+ to tiles by their respective ID.
+These numbers are referenced when defining tile attributes in +tiles.ini+.
+
+=== [animations]
+
+In our example we have:
+
+----
+[animations]
+# water highlights
+29=0.5,37
+37=1.0,29
+----
+
+This tells Hypatia to make tile 29 into an animated tile by using tile #29 as the first frame, and tile #37 as the second frame. The first frame will play for half a second, and the second frame will play for one second.
+
+The syntax is: +tile id number=duration in seconds,tile id for the next frame+.
+
+=== [animate_effect]
+
+This section denotes which tiles to turn into an animation, and how. This is different from regular tile animations which are simply chained tiles. +[animate_effect]+ defines ways of _automagically_ making animations using effects on a tile.
+
+----
+[animate_effect]
+21=cycle
+----
+
+In the above example, tile #21 will be turned into an animation which cycles its colors every frame.
+
+=== [flags]
 
 Here's an example of making tiles 0 and 8 impassable/solid to players with the +impass_all+ flag:
 
@@ -50,7 +106,7 @@ Here's an example of making tiles 0 and 8 impassable/solid to players with the +
 
 As of writing this, +impass_all+ is the only flag demonstratable in the +example/game.py+ demo.
 
-== Easy editing
+== Easy graphical editing
 
 You should keep a GIMP/editable version of your tilemap handy, which has a layer beneath the layer of the tilesheet which is simply a grid/checkerboard whose cells are the tilesheet's tile size. Such as this for a tilesheet whose tile size is 16x16:
 
