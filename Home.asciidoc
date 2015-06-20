@@ -6,12 +6,15 @@ Here are some links for people checking out _Hypatia_ for the first time:
 
   * link:Screenshots-and-Recordings[See some screenshots!]
 
+Be sure to read the link:Nonprogrammer-Guide[] even if you are a programmer.
+
 == About Hypatia
 
-  * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
   * link:About-the-Creator[Hypatia creator's bio and contact info]
+  * link:Profiles[Hypatia on the web/social media/contact info]
 
 == For more support
 
-There's an official IRC channel! +#hypatia+ is the official IRC channel, on link:http://irc.lillian.link[irc.lillian.link] (the author's IRC server).
+  * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
+  * link:irc://irc.freenode.net/#hypatia[##hypatia on Freenode]
 
