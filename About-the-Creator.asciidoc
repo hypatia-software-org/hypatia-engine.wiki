@@ -14,10 +14,5 @@ It really means a lot. :)
 
 == Contacting Lillian
 
-IRC::
-    _Lillian_ on link:http://irc.lillian.link/[irc.lillian.link] or _irc.freenode.net_.
-Twitter::
-  link:https://twitter.com/LilyLemmer[Lily's Twitter]
-Email::
-  lillian.lynn.lemmer@gmail.com
+Checkout the link:Profiles[] page.
 
