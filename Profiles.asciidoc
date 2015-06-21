@@ -11,7 +11,7 @@ The purpose of this document is to enumerate all accounts and profiles associate
   * link:https://www.bountysource.com/teams/hypatia[Bountysource]
   * link:https://www.facebook.com/HypatiaGameEngine[Facebook]
   * link:http://hypatiagameengine.tumblr.com/[Tumblr]
-  * Official support chat: link:http://webchat.freenode.net/?channels=%23%23hypatia[##hypatia on Freenode]
+  * Official support chat: link:http://webchat.freenode.net/?channels=hypatia[#hypatia on Freenode]
 
 == The Author's Profiles and Accounts (Lillian Lemmer)
 
