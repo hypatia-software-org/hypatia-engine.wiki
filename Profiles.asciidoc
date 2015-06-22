@@ -16,7 +16,7 @@ The purpose of this document is to enumerate all accounts and profiles associate
 == The Author's Profiles and Accounts (Lillian Lemmer)
 
   * link:http://lillianlemmer.imgur.com[Imgur]
-  * link:https://twitter.com/lillilemmer[Twitter]
+  * link:https://twitter.com/lilylemmer[Twitter]
   * link:https://github.com/lillian-lemmer[GitHub]
   * link:https://plus.google.com/u/0/117410310216537555461[Google+]
   * link:http://about.lillian.link/[Website]
