@@ -1,4 +1,4 @@
-image:https://raw.githubusercontent.com/lillian-lemmer/hypatia/master/media/logo/paypal%20banner%20%28750x90%29.png[Hypatia]
+image:https://lillian-lemmer.github.io/media/logos/logo-dark-563x111.png[Hypatia]
 
 This is the home page of the Hypatia wiki.
 
