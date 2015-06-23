@@ -2,6 +2,8 @@ image:https://raw.githubusercontent.com/lillian-lemmer/hypatia/master/media/logo
 
 This is the home page of the Hypatia wiki.
 
+Hypatia link:Platform-Support[supports FreeBSD first, but has great support for just about any platform].
+
 Here are some links for people checking out _Hypatia_ for the first time:
 
   * link:Screenshots-and-Recordings[See some screenshots!]
