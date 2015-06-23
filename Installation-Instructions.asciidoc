@@ -46,8 +46,7 @@ pkg install python27 py27-pip py27-game
 [source,tcsh]
 .Run as a normal user:
 ----
-pip install --user pillow pyganim
-./setup.py install --user
+pip install --user -r requirements.txt .
 ----
 
 == Ubuntu
@@ -76,8 +75,7 @@ apt-get install python-pygame python-pip
 .As a regular user:
 [source,bash]
 ----
-pip install --user pyganim Pillow
-./setup.py install --user
+pip install --user -r requirements.txt .
 ----
 
 == Linuxmint
@@ -106,8 +104,7 @@ apt-get install python-pygame
 [source,bash]
 .Run as a regular user:
 ----
-pip install --user pyganim PIL
-./setup.py install --user
+pip install --user -r requirements.txt .
 ----
 
 === Python 3.4
@@ -142,10 +139,13 @@ pip3 install --user Image pyganim
 hg clone https://bitbucket.org/pygame/pygame
 cd pygame
 python3 setup.py build
-python3 setup.py install --user
+cd ..
+pip3 install --user -r requirements.txt .
 ----
 
 == Windows
+
+These instructions are really horrible. However, you can just download and extract +demo/hypatia-demo-for-windows.zip+.
 
 === 1. Install Python
 
