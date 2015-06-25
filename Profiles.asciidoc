@@ -2,11 +2,11 @@
 
 The purpose of this document is to enumerate all accounts and profiles associated with Hypatia, especially in regard to social media or contact.
 
-NEEEED TO MENTION INDIEDB PROFILES AND SUCHALSAJ;LDSAKFJ;
+This excludes methods of supporting Hypatia financially, which can be found on the link:Support-the-Project[] page.
 
 == Hypatia Profiles and Accounts
 
-  * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+ Community] -- maybe remove this
+  * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+ Community]
   * link:https://plus.google.com/113214171124150458923/[Google+ Page]
   * link:http://www.youtube.com/channel/UCSLJUqd08C1rdnNdihnl81A[YouTube]
   * link:http://lillian-lemmer.github.io/hypatia[Website]
@@ -20,6 +20,7 @@ NEEEED TO MENTION INDIEDB PROFILES AND SUCHALSAJ;LDSAKFJ;
 
   * link:http://lillianlemmer.imgur.com[Imgur]
   * link:https://twitter.com/lilylemmer[Twitter]
+  * link:https://news.ycombinator.com/user?id=lillian-lemmer[Hacker News]
   * link:https://github.com/lillian-lemmer[GitHub]
   * link:https://plus.google.com/u/0/117410310216537555461[Google+]
   * link:http://about.lillian.link/[Website]
