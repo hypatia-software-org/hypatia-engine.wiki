@@ -15,6 +15,7 @@ This excludes methods of supporting Hypatia financially, which can be found on t
   * link:http://hypatiagameengine.tumblr.com/[Tumblr]
   * Official support chat: link:http://webchat.freenode.net/?channels=hypatia[#hypatia on Freenode]
   * link:http://www.indiedb.com/engines/hypatia[IndieDB]
+  * link:http://alternativeto.net/software/hypatia/[alternativeto.net]
 
 == The Author's Profiles and Accounts (Lillian Lemmer)
 
@@ -27,6 +28,7 @@ This excludes methods of supporting Hypatia financially, which can be found on t
   * link:http://www.reddit.com/user/lillian-lemmer/[Reddit]
   * link:http://lillisarchive.tumblr.com/[Tumblr]
   * link:https://gratipay.com/~lillian-lemmer/[GratiPay]
+  * link:http://hackerstreet.in/user?id=lillian-lemmer[HackerStreet.India]
   * link:https://www.bountysource.com/people/33408-lillian-lemmer[Bountysource]
   * link:http://stackoverflow.com/users/4443482/lillian-lemmer[Stackoverflow]
   * link:http://irc.lillian.link/[IRC] (irc.lillian.link)
