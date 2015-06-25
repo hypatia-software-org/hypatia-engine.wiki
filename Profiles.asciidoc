@@ -2,6 +2,8 @@
 
 The purpose of this document is to enumerate all accounts and profiles associated with Hypatia, especially in regard to social media or contact.
 
+NEEEED TO MENTION INDIEDB PROFILES AND SUCHALSAJ;LDSAKFJ;
+
 == Hypatia Profiles and Accounts
 
   * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+ Community] -- maybe remove this
@@ -12,6 +14,7 @@ The purpose of this document is to enumerate all accounts and profiles associate
   * link:https://www.facebook.com/HypatiaGameEngine[Facebook]
   * link:http://hypatiagameengine.tumblr.com/[Tumblr]
   * Official support chat: link:http://webchat.freenode.net/?channels=hypatia[#hypatia on Freenode]
+  * link:http://www.indiedb.com/engines/hypatia[IndieDB]
 
 == The Author's Profiles and Accounts (Lillian Lemmer)
 
