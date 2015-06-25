@@ -20,3 +20,11 @@ Be sure to read the link:Nonprogrammer-Guide[] even if you are a programmer.
   * link:https://github.com/lillian-lemmer/hypatia#readme[The official Hypatia project readme.adoc] has some really good cursory info.
   * Official support chat: link:http://webchat.freenode.net/?channels=hypatia[#hypatia on Freenode]
 
+== Support the Growth of Hypatia
+
+  * link:https://www.patreon.com/lilylemmer[Fund/support me on Patreon (monthly donations)]
+  * link:https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YFHB5TMMXMNT6[Donate through PayPal]
+  * link:https://www.bountysource.com/teams/hypatia[Donate, or demand features in exchange for cash, through Bountysource]
+  * link:https://gratipay.com/~lillian-lemmer/[Donate through Gratipay]
+
+
