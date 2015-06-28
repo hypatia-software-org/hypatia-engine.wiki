@@ -27,7 +27,7 @@ $ ffmpeg -i 2015-06-28-trimmed.ogv -r 11 -f image2pipe -vcodec ppm - | convert -
 You can trim down the size of the gif using a package called +gifsicle+, which is available on FreeBSD:
 
 ----
-$ gifsicle -O2 in.gif -o out.gif
+$ gifsicle -O3 in.gif -o out.gif
 ----
 
 === references
