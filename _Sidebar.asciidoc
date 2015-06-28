@@ -25,9 +25,5 @@ Errors in the wiki? Comments or suggestions? Please email me at lillian.lynn.lem
 
 == Support
 
-  * link:https://www.patreon.com/lilylemmer[Fund/support me on Patreon (monthly donations)]
-  * link:https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YFHB5TMMXMNT6[Donate through PayPal]
-  * link:https://www.bountysource.com/teams/hypatia[Donate, or demand features in exchange for cash, through Bountysource]
-  * link:https://gratipay.com/~lillian-lemmer/[Donate through Gratipay]
-  * Official link:Support-the-Project[Support the Project] Page (has ALL the info on how YOU can help Hypatia)
+Official link:Support-the-Project[Support the Project] Page (has ALL the info on how YOU can help Hypatia)
 

@@ -1,10 +1,16 @@
+Windows users can simply download link:https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[] if they don't wish to edit the source.
+
 == Note for ALL platforms
 
 The easiest way to install Hypatia is to just use +pip install hypatia_engine+, however it may not me as current as the other methods.
 
+<<<<<<< HEAD
 For Windows, if you don't want to do any programming: link:http://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[hypatia-demo-windows-current.zip]. It's a standalone executable; you just extract the archive and run _game.exe_.
 
 For programmers, and other operating systems in general, you need to download one of either:
+=======
+For any supported operating system, and/or to program with Hypatia:
+>>>>>>> b02f63c343a7717e218a10d905aecbd9afa2f6ab
 
   * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
   * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
@@ -145,7 +151,7 @@ pip3 install --user -r requirements.txt .
 
 == Windows
 
-These instructions are really horrible. However, you can just download and extract +demo/hypatia-demo-for-windows.zip+.
+These instructions are really horrible. However, you can just download and extract link:https://lillian-lemmer.github.io/releases/hypatia-demo-windows-current.zip[].
 
 === 1. Install Python
 

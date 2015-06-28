@@ -25,7 +25,7 @@ $ ffmpeg -i in.ogv -codec:v libvpx -quality good -cpu-used 0 -b:v 600k -maxrate 
 Converting to GIF:
 
 ----
-$ ffmpeg -i 2015-06-28-trimmed.ogv -r 15 -f image2pipe -vcodec ppm - | convert -loop 0 - gif:- | convert -layers Optimize - vers4_norgb.gif
+$ ffmpeg -i 2015-06-28-trimmed.ogv -r 11 -f image2pipe -vcodec ppm - | convert -loop 0 - gif:- | convert -layers Optimize - vers4_norgb.gif
 ----
 
 You can trim down the size of the gif using a package called +gifsicle+, which is available on FreeBSD:
