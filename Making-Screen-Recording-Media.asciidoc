@@ -60,4 +60,5 @@ $ gifsicle -O3 in.gif -o out.gif
 
   * http://superuser.com/questions/377343/cut-part-from-video-file-from-start-position-to-end-position-with-ffmpeg
   * https://medium.com/@ndorigatti/increasing-gif-export-quality-e2eb9efef845
+  * https://gist.github.com/dergachev/4627207
 
