@@ -1,0 +1,34 @@
+At some point you'll probably want a good way to distribut erecordings of gameplay.
+
+I like to use +ffmpeg+, +convert+, and +gtk-recordmydesktop+ in FreeBSD.
+
+Trimming video from +[start seconds]+ until +[duration seconds]+ thereafter:
+
+----
+$ ffmpeg -i in.ogv -ss [start seconds] -t [duration seconds] -c:v copy -c:a copy out.ogv
+----
+
+Converting to webm:
+
+.Note: why am I scaling?
+----
+$ ffmpeg -i in.ogv -codec:v libvpx -quality good -cpu-used 0 -b:v 600k -maxrate 600k -bufsize 1200k -qmin 10 -qmax 42 -vf scale=-1:480 -threads 4 -codec:a vorbis -b:a 128k out.webm
+----
+
+Converting to GIF:
+
+----
+$ ffmpeg -i 2015-06-28-trimmed.ogv -r 11 -f image2pipe -vcodec ppm - | convert -loop 0 - gif:- | convert -layers Optimize - vers4_norgb.gif
+----
+
+You can trim down the size of the gif using a package called +gifsicle+, which is available on FreeBSD:
+
+----
+$ gifsicle -O2 in.gif -o out.gif
+----
+
+=== references
+
+  * http://superuser.com/questions/377343/cut-part-from-video-file-from-start-position-to-end-position-with-ffmpeg
+  * https://medium.com/@ndorigatti/increasing-gif-export-quality-e2eb9efef845
+
