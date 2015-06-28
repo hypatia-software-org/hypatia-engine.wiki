@@ -4,6 +4,8 @@ The purpose of this document is to enumerate all accounts and profiles associate
 
 This excludes methods of supporting Hypatia financially, which can be found on the link:Support-the-Project[] page.
 
+NEED TO MENTION COVERALLS AND TRAVIS
+
 == Hypatia Profiles and Accounts
 
   * link:https://plus.google.com/u/0/communities/111196048863972056944[Google+ Community]
