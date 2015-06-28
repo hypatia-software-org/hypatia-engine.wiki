@@ -19,7 +19,7 @@ $ ffmpeg -i in.ogv -codec:v libvpx -quality good -cpu-used 0 -b:v 600k -maxrate 
 
 Converting to GIF:
 
-.Note: +-r 11+ means to force 11 FPS
+.Note: +-r 11+ means to force 11 FPS; I like to add +-vf scale=320x240+ to scale the GIF down to 320x240.
 ----
 $ ffmpeg -i 2015-06-28-trimmed.ogv -r 11 -f image2pipe -vcodec ppm - | convert -loop 0 - gif:- | convert -layers Optimize - vers4_norgb.gif
 ----
