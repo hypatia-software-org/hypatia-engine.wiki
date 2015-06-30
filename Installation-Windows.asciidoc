@@ -8,179 +8,39 @@ To see which versions of Windows are supported, link:Supported-Platforms[].
 
 For Windows, if you don't want to do any programming: link:http://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[hypatia-demo-windows-current.zip]. It's a standalone executable; you just extract the archive and run _game.exe_.
 
-== Other
+== Programmers
 
-The easiest way to install Hypatia is to just use +pip install hypatia_engine+, however it may not me as current as the other methods.
-
-For Windows, if you don't want to do any programming:
-
-  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/raw/master/demo/hypatia-demo-for-windows.zip[Windows standalone executable]
-  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/raw/develop/demo/hypatia-demo-for-windows.zip[Windows standalone executable]
-
-For Windows and other operating systems, and/or to program with Hypatia:
-
-  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
-  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
-
-More specific per-platform installation notes and details:
-
-  * link:#freebsd[Installing on FreeBSD]
-  * link:#ubuntu[Installing on Ubuntu]
-  * link:#linuxmint[Installing on Linuxmint]
-  * link:#windows[Installing on Windows]
-
-== FreeBSD
-
-Tested on FreeBSD 10.1-RELEASE.
-
-=== Python 2.7
-
-==== The Easy Way
-
-Make sure you have sudo installed!
-
-Simply run the installer included with Hypatia:
-
-----
-$ chmod +x install-freebsd-py27.sh
-$ ./install-freebsd-py27.sh
-----
-
-==== The hard way
-
-Install Python 2.7.x, pip, pygame, pillow, and pyganim.
-
-[source,tcsh]
-.Run with +sudo+ or as +root+:
-----
-pkg install python27 py27-pip py27-game
-----
-
-[source,tcsh]
-.Run as a normal user:
-----
-pip install --user -r requirements.txt .
-----
-
-== Ubuntu
-
-=== Python 2.7
-
-==== The Easy Way
-
-Simply run the installer included with Hypatia:
-
-----
-$ chmod +x install-ubuntu-py27.sh
-$ ./install-ubuntu-py27.sh
-----
-
-==== The hard way
-
-Install pygame, pip, pyganim, and pillow.
-
-[source,bash]
-.Run with +sudo+ or as +root+:
-----
-apt-get install python-pygame python-pip
-----
-
-.As a regular user:
-[source,bash]
-----
-pip install --user -r requirements.txt .
-----
-
-== Linuxmint
-
-=== Python 2.7
-
-==== The Easy Way
-
-Simply run the installer included with Hypatia:
-
-----
-$ chmod +x install-linuxmint-py27.sh
-$ ./install-linuxmint-py27.sh
-----
-
-==== The hard way
-
-Install pygame, pyganim, PIL
-
-[source]
-.Run with +sudo+ or as +root+:
-----
-apt-get install python-pygame
-----
-
-[source,bash]
-.Run as a regular user:
-----
-pip install --user -r requirements.txt .
-----
-
-=== Python 3.4
-
-==== The Easy Way
-
-Simply run the installer included with Hypatia:
-
-----
-$ chmod +x install-linuxmint-py34.sh
-$ ./install-linuxmint-py34.sh
-----
-
-==== The hard way
-
-Save the following script as +install.sh+, then +chmod +x install.sh+ and +sudo ./install+.
-
-[source,bash]
-.This shell script installs all of the dependencies required:
-----
-# install depends
-sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
-     libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev\
-     libsdl-gfx1.2-dev libsdl-net1.2-dev libsdl-image1.2-dev\
-     libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
-     libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
-     libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
-     libportmidi-dev libsmpeg-dev
-pip3 install --user Image pyganim
-
-# compile pygame
-hg clone https://bitbucket.org/pygame/pygame
-cd pygame
-python3 setup.py build
-cd ..
-pip3 install --user -r requirements.txt .
-----
-
-== Windows
-
-These instructions are really horrible. However, you can just download and extract +demo/hypatia-demo-for-windows.zip+.
-
-=== 1. Install Python
+=== Installing Python
 
 link:https://www.python.org/downloads/[Download the latest version of Python 3.x for Windows], e.g., link:https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi[Python 3.4.3], and install it. The setup defaults of the are fine; you can click _next_ until the wizard finishes.
 
-=== 2. Enter a command to install dependencies
+=== Installing Requirements
 
 Open the _command prompt_ and type:
 
 [source,batch]
 ----
-C:\Python34\Scripts\pip.exe install pyganim pillow
+C:\Python34\Scripts\pip.exe install requirements/base.txt
+C:\Python34\Scripts\pip.exe install requirements/python3.txt
 ----
 
-=== 3. Download a file and enter a command
+=== Installing Pygame
 
-Download the appropriate pygame _whl_ file (link:http://www.lfd.uci.edu/~gohlke/pythonlibs/68tmfkay/pygame-1.9.2a0-cp34-none-win_amd64.whl[pygame-1.9.2a0-cp34-none-amd64.whl]) from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_].
+Download the appropriate pygame _whl_ file from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_], or link:http://www.pygame.org/download.shtml[download a Windows installer from the Pygame website].
+
+If you chose the _whl_ method, good for you! If not, you can skip the rest of this section
 
 Open a command prompt in the directory which contains the _whl_ file (shift + right click, choose _open command window here_) and execute this command *IN THE SAME DIRECTORY WHICH CONTAINS +setup.py+*:
 
 [source,batch]
 ----
 C:\Python34\Scripts\pip.exe install -r pygame-1.9.2a0-cp34-none-amd64.whl .
+----
+
+=== Install Hypatia
+
+[source,batch]
+----
+C:\Python34\Scripts\pip.exe install .
 ----
 

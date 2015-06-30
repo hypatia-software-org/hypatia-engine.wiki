@@ -1,27 +1,21 @@
-Windows users can simply download link:https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[] if they don't wish to edit the source.
+Windows users can simply download link:https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[] if they don't wish to do any programming.
 
 == Note for ALL platforms
 
 The easiest way to install Hypatia is to just use +pip install hypatia_engine+, however it may not me as current as the other methods.
 
-<<<<<<< HEAD
-For Windows, if you don't want to do any programming: link:http://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[hypatia-demo-windows-current.zip]. It's a standalone executable; you just extract the archive and run _game.exe_.
-
-For programmers, and other operating systems in general, you need to download one of either:
-=======
-For any supported operating system, and/or to program with Hypatia:
->>>>>>> b02f63c343a7717e218a10d905aecbd9afa2f6ab
-
   * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
   * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
+
+== Specific Platform Instructions
 
 More specific per-platform installation notes and details:
 
   * link:#freebsd[Installing on FreeBSD]
   * link:#ubuntu[Installing on Ubuntu]
   * link:#linuxmint[Installing on Linuxmint]
-  * link:#windows[Installing on Windows]
-
+  * link:Installation-Windows[Installing on Windows]
+  
 == FreeBSD
 
 Tested on FreeBSD 10.1-RELEASE.
@@ -35,7 +29,7 @@ Make sure you have sudo installed!
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod +x install-freebsd-py27.sh
+$ chmod u+x install-freebsd-py27.sh
 $ ./install-freebsd-py27.sh
 ----
 
@@ -52,7 +46,7 @@ pkg install python27 py27-pip py27-game
 [source,tcsh]
 .Run as a normal user:
 ----
-pip install --user -r requirements.txt .
+pip install --user -r requirements/python2.txt .
 ----
 
 == Ubuntu
@@ -64,7 +58,7 @@ pip install --user -r requirements.txt .
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod +x install-ubuntu-py27.sh
+$ chmod u+x install-ubuntu-py27.sh
 $ ./install-ubuntu-py27.sh
 ----
 
@@ -81,7 +75,7 @@ apt-get install python-pygame python-pip
 .As a regular user:
 [source,bash]
 ----
-pip install --user -r requirements.txt .
+pip install --user -r requirements/python2.txt .
 ----
 
 == Linuxmint
@@ -93,7 +87,7 @@ pip install --user -r requirements.txt .
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod +x install-linuxmint-py27.sh
+$ chmod u+x install-linuxmint-py27.sh
 $ ./install-linuxmint-py27.sh
 ----
 
@@ -110,7 +104,7 @@ apt-get install python-pygame
 [source,bash]
 .Run as a regular user:
 ----
-pip install --user -r requirements.txt .
+pip install --user -r requirements/python2.txt .
 ----
 
 === Python 3.4
@@ -146,34 +140,6 @@ hg clone https://bitbucket.org/pygame/pygame
 cd pygame
 python3 setup.py build
 cd ..
-pip3 install --user -r requirements.txt .
-----
-
-== Windows
-
-These instructions are really horrible. However, you can just download and extract link:https://lillian-lemmer.github.io/releases/hypatia-demo-windows-current.zip[].
-
-=== 1. Install Python
-
-link:https://www.python.org/downloads/[Download the latest version of Python 3.x for Windows], e.g., link:https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi[Python 3.4.3], and install it. The setup defaults of the are fine; you can click _next_ until the wizard finishes.
-
-=== 2. Enter a command to install dependencies
-
-Open the _command prompt_ and type:
-
-[source,batch]
-----
-C:\Python34\Scripts\pip.exe install pyganim pillow
-----
-
-=== 3. Download a file and enter a command
-
-Download the appropriate pygame _whl_ file (link:http://www.lfd.uci.edu/~gohlke/pythonlibs/68tmfkay/pygame-1.9.2a0-cp34-none-win_amd64.whl[pygame-1.9.2a0-cp34-none-amd64.whl]) from link:http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygame[this section on Christoph Gohlke's _Python Extension Packages for Windows_].
-
-Open a command prompt in the directory which contains the _whl_ file (shift + right click, choose _open command window here_) and execute this command *IN THE SAME DIRECTORY WHICH CONTAINS +setup.py+*:
-
-[source,batch]
-----
-C:\Python34\Scripts\pip.exe install -r pygame-1.9.2a0-cp34-none-amd64.whl .
+pip3 install --user -r requirements/python3.txt .
 ----
 

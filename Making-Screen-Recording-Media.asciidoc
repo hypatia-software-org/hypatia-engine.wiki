@@ -31,6 +31,8 @@ $ ffmpeg -i 2015-06-28-trimmed.ogv -r 10 -vcodec png out-static-%03d.png
 
 +%03d+ means three-digit-leading-zeros. I used this so the hundreds of frames outputted would be sorted correctly. If you had _thousands_ of frames you'd use +%04d+.
 
+You can also use +-r x+ where x is the # of frames per second you desire.
+
 Now you have to convert those PNGs generated to frames of a GIF:
 
 ----
