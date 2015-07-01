@@ -16,7 +16,7 @@ Operating system support (in order of priority):
   . Linux
   . Windows
   . Mac
-  . Android
+  . Android (not actually supported YET)
 
 Here are some operating systems which have been tested with Hypatia (at some point):
 
