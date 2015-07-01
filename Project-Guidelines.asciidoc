@@ -6,6 +6,8 @@ The Hypatia game engine is a large software project, which entails many facets, 
 
 I use this guide for my git brnaching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_].
 
+Clone from the develop branch, please.
+
 == Documents, Documentation
 
   * Lots of tutorials
@@ -40,6 +42,31 @@ Python style guidelines:
   * Everything must have a py.test proof.
 
 Demo must keep up-to-date and show off all the features of the system.
+
+=== My particular style
+
+The following statements must have a blank line above and below:
+
+  * +return+
+  * +break+
+  * +continue+
+  * +yield+
+
+The following must have a blank line above:
+
+  * +except+: when the respective +try+ block exceeds one line
+  * +else+, +elif+: when the previous +else+, +elif+, or +if+ block exceeded one line
+
+I tend to favor this method for writing long lists:
+
+----
+a_long_list = [
+               'i guess this list was too long',
+               'so it got broken up into chunks',
+               'and I decided to format it like this',
+               'which is what i've seen in pep8'
+              ]
+----
 
 == Fundraising
 
