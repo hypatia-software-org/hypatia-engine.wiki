@@ -29,7 +29,6 @@ Make sure you have sudo installed!
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod u+x install-freebsd-py27.sh
 $ ./install-freebsd-py27.sh
 ----
 
@@ -58,7 +57,6 @@ pip install --user -r requirements/python2.txt .
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod u+x install-ubuntu-py27.sh
 $ ./install-ubuntu-py27.sh
 ----
 
@@ -87,7 +85,6 @@ pip install --user -r requirements/python2.txt .
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod u+x install-linuxmint-py27.sh
 $ ./install-linuxmint-py27.sh
 ----
 
@@ -114,7 +111,6 @@ pip install --user -r requirements/python2.txt .
 Simply run the installer included with Hypatia:
 
 ----
-$ chmod +x install-linuxmint-py34.sh
 $ ./install-linuxmint-py34.sh
 ----
 
