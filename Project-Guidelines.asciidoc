@@ -1,4 +1,6 @@
-Hello, Lillian here, I'd like to enumerate some of the important project guidelines, e.g., style, project management.
+== Purpose
+
+The Hypatia game engine is a large software project, which entails many facets, some of which extending beyond the scope of the code. This document enumerates guidelines for programming contributors, and otherwise. It spans social guidelines, as well as technical ones.
 
 == Repository Guidelines
 
