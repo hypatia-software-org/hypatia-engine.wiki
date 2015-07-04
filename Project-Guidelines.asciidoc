@@ -2,6 +2,8 @@
 
 This document denotes, primarily, guidelines for developers when contributing to Hypatia. Although, this also serves as a general contributors guideline document.
 
+If you're looking for the _code of conduct_, there is a +code-of-conduct.adoc+ file in the project root.
+
 == Pull Requests
 
 I (try to) use this git branching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_]. Please branch from the +develop+ branch.
