@@ -124,6 +124,7 @@ Docstrings are required for modules, functions, classes, and methods.
 We also use require doctests for all classes, methods, and functions. It is also required to run doctest if a module is being executed as main. Here are some relevant cherry-picked resources on the matter:
 
   * link:https://docs.python.org/2/library/doctest.html[Official Python guide on doctests]
+  * link:http://pymotw.com/2/doctest/[A wonderful, more thorough guide on doctests]
 
 Our doctests are verified by Travis CI. You can avoid embarassment by running the +test.sh+ supplied in the repo to test your changes.
 
