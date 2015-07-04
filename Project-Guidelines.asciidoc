@@ -1,12 +1,10 @@
 == Purpose
 
-The Hypatia game engine is a large software project, which entails many facets, some of which extending beyond the scope of the code. This document enumerates guidelines for programming contributors, and otherwise. It spans social guidelines, as well as technical ones.
+This document denotes, primarily, guidelines for developers when contributing to Hypatia.
 
-== Repository Guidelines
+== Pull Requests
 
-I use this guide for my git brnaching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_].
-
-Clone from the develop branch, please.
+I (try to) use this git branching model: link:http://nvie.com/posts/a-successful-git-branching-model/[_A Successful git Branching Model_]. Please branch from the +develop+ branch.
 
 == Documents, Documentation
 
@@ -27,21 +25,14 @@ Clone from the develop branch, please.
     ** Readme documents
     ** Website
 
-== Developer Guidelines
+== Python Style Guidelines
 
-Python style guidelines:
+Hypatia is strict about the style of code.
 
-  * PEP8
-  * Google Docstrings
-  * Everything must have a docstring.
-  * Docstrings must be impressively thorough.
-  * Everything must have a doctest.
-  * All features must be implemented as simply as possible, without diminishing the flexibility required in said feature
-  * More objects. Logical objects. Flexible objects. Extendable objects.
-  * Use functions where appopriate, classes where appropriate.
-  * Everything must have a py.test proof.
-
-Demo must keep up-to-date and show off all the features of the system.
+  * Aim for 100% test coverage, as seen through link:https://coveralls.io/r/lillian-lemmer/hypatia[coveralls.io]
+  * Hypatia has a strict style code. PEP8 nonconforming code will generate errors on the link:https://travis-ci.org/lillian-lemmer/hypatia[Travis CI account]
+  * Code is also checked by link:https://codeclimate.com/github/lillian-lemmer/hypatia[code climate]
+  * Use +test.sh+ in the repo's root to test your code *before* commit. It uses pytest, pytest-cov, and pytest-pep8.
 
 === My particular style
 
@@ -51,11 +42,59 @@ The following statements must have a blank line above and below:
   * +break+
   * +continue+
   * +yield+
+  * +raise+
+
+Example of _must have a blank line above and below_:
+
+----
+if x == 2:
+
+    continue
+
+elif x == 3:
+
+    return None
+
+elif x == 4:
+    x += 1
+elif x == 6:
+
+    break
+
+elif x == 10:
+
+    raise Exception('derp!')
+----
 
 The following must have a blank line above:
 
   * +except+: when the respective +try+ block exceeds one line
   * +else+, +elif+: when the previous +else+, +elif+, or +if+ block exceeded one line
+
+Example of _must have a blank line above_:
+
+----
+try:
+    d = {}
+    d['lol no such key']
+
+except KeyError:
+    print("what a horrible example")
+
+if x == 3:
+    x += 5
+    y -= 3
+    a = x - y
+
+elif x == 5:
+    x -= 4
+elif x == 6:
+    x += 8
+    y -= 9
+
+else:
+    x = 5
+----
 
 I tend to favor this method for writing long lists:
 
@@ -68,18 +107,27 @@ a_long_list = [
               ]
 ----
 
-== Fundraising
+=== Docstrings
 
-  * Sell anything-merch
+Hypatia is strictest about _docstrings_. The docstring convention used is the Google docstring format. Here are some great references on that style:
 
-=== Donations
+  * link:http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html[Example Google docstrings]
+  * link:http://google.github.io/styleguide/pyguide.html[The official spec from Google]
+  * We use Sphinx to generate our API docs, for more info see +sphinx-source/readme.asciidoc+.
+  * Napoleon is a Sphinx module we use which parses Google-style docstrings. It'd be a good idea to read link:http://sphinxcontrib-napoleon.readthedocs.org/en/latest/[the official Napoleon/Google docstring docs].
+  * link:http://gki.informatik.uni-freiburg.de/teaching/ws1415/info1/docs/example.py[Fancier usage example]
 
-  * Explain how donations help us work
-  * Physical gifts--amazon wishlist a great idea
-  * No begging for donations; no guilt tripping
-  * Don't expect or demand anyone to donate, ever.
+Docstrings are required for modules, functions, classes, and methods.
 
-== Marketing, online presence
+==== Doctests
 
-  * We should make a subreddit for Hypatia. This could also doube as a resource dump.
+We also use require doctests for all classes, methods, and functions. It is also required to run doctest if a module is being executed as main. Here are some relevant cherry-picked resources on the matter:
+
+  * link:https://docs.python.org/2/library/doctest.html[Official Python guide on doctests]
+
+Our doctests are verified by Travis CI. You can avoid embarassment by running the +test.sh+ supplied in the repo to test your changes.
+
+== Testing/py.test/tests
+
+The +test.sh+ should be sufficient.
 
