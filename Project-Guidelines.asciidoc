@@ -1,6 +1,6 @@
 == Purpose
 
-This document denotes, primarily, guidelines for developers when contributing to Hypatia.
+This document denotes, primarily, guidelines for developers when contributing to Hypatia. Although, this also serves as a general contributors guideline document.
 
 == Pull Requests
 
