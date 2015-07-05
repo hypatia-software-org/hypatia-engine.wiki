@@ -125,6 +125,7 @@ Hypatia is strictest about _docstrings_. The docstring convention used is the Go
   * We use Sphinx to generate our API docs, for more info see +sphinx-source/readme.asciidoc+.
   * Napoleon is a Sphinx module we use which parses Google-style docstrings. It'd be a good idea to read link:http://sphinxcontrib-napoleon.readthedocs.org/en/latest/[the official Napoleon/Google docstring docs].
   * link:http://gki.informatik.uni-freiburg.de/teaching/ws1415/info1/docs/example.py[Fancier usage example]
+  * Don't go crazy with restfultext markdown
 
 Docstrings are required for modules, functions, classes, and methods.
 
