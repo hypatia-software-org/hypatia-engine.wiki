@@ -10,9 +10,12 @@ I (try to) use this git branching model: link:http://nvie.com/posts/a-successful
 
 == Documents, Documentation
 
-Always use gender neutral pronouns in all documentation, including code comments, e.g., they, them, their.
+=== Rules
 
-An idea of what documentation entails:
+  * Always use gender neutral pronouns in all documentation, including code comments, e.g., they, them, their.
+  * Use one space (not two) to separate sentence.
+
+=== An idea of what documentation entails:
 
   * Lots of tutorials
 
