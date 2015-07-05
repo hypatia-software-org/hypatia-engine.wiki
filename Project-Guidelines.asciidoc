@@ -11,6 +11,7 @@ I (try to) use this git branching model: link:http://nvie.com/posts/a-successful
 == Marketing, Branding
 
   * The official brand color of Hypatia is #FF358B, taken from link:https://color.adobe.com/oddend-color-theme-2181/edit/?copy=true&base=0&rule=Custom&selected=2&name=Copy%20of%20oddend&mode=rgb&rgbvalues=0.001,0.001,0.001,0.2,0.2,0.2,1,0.207843,0.545098,0.00392157,0.690196,0.941176,0.682353,0.933333,0&swatchOrder=0,1,2,3,4[this particular color scheme on adobe color]
+  * Use the brand color whenever possible
 
 == Documents, Documentation
 
