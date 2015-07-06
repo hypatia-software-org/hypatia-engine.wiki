@@ -19,6 +19,7 @@ I (try to) use this git branching model: link:http://nvie.com/posts/a-successful
 
   * Always use gender neutral pronouns in all documentation, including code comments, e.g., they, them, their.
   * Use one space (not two) to separate sentence.
+  * Docstrings are in reStructuredText, documents are in markdown (wiki, readme, etc.)
 
 === An idea of what documentation entails:
 
