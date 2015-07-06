@@ -1,12 +1,8 @@
-#######################
-Windows + Nonprogrammer
-#######################
+# Windows + Nonprogrammer
 
 Windows users can simply download [the current Windows standalone (.zip)](https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip) if they don't wish to do any programming.
 
-#######################
-Using an Install Script
-#######################
+# Using an Install Script
 
 The following table illustrates which OS/python combinations have an install script made for it. These install scripts would take care of _everything_. Run once and done.
 
@@ -39,19 +35,16 @@ Oh, and don't forget you'll need to manually install `pygame`:
   * [Installing on Linuxmint])#linuxmint)
   * [[Installing Pygame on Windows|Installation-Windows]]
 
-#################
-Installing Pygame
-#################
+# Installing Pygame
 
 More specific per-platform installation notes and details:
 
-FreeBSD
-=======
+## FreeBSD
 
 Tested on FreeBSD 10.1-RELEASE.
 
-Python 2.7
-----------
+### Python 2.7
+
 The easy way is to run the installer included with Hypatia:
 
 ```shell
@@ -66,11 +59,10 @@ $ sudo pkg install python27 py27-pip py27-game
 $ pip install --user -r requirements/python2.txt .
 ```
 
-Ubuntu
-======
+## Ubuntu
 
-Python 2.7
-----------
+### Python 2.7
+
 Simply run the installer included with Hypatia:
 
 ```shell
