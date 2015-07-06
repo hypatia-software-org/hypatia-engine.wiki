@@ -1,12 +1,16 @@
-# Windows + Nonprogrammer
+#######################
+Windows + Nonprogrammer
+#######################
 
 Windows users can simply download [the current Windows standalone (.zip)](https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip) if they don't wish to do any programming.
 
-# Using an Install Script
+#######################
+Using an Install Script
+#######################
 
 The following table illustrates which OS/python combinations have an install script made for it. These install scripts would take care of _everything_. Run once and done.
 
-table here
+TABLE HERE WHICH LINKS TO VARIOUS SCRIPTS
 
 # Simple Overview for ALL platforms
 
@@ -35,62 +39,49 @@ Oh, and don't forget you'll need to manually install `pygame`:
   * [Installing on Linuxmint])#linuxmint)
   * [[Installing Pygame on Windows|Installation-Windows]]
 
-# Installing Pygame
+#################
+Installing Pygame
+#################
 
 More specific per-platform installation notes and details:
 
-## FreeBSD
+FreeBSD
+=======
 
 Tested on FreeBSD 10.1-RELEASE.
 
-### Python 2.7
-
-#### The Easy Way
-
-Make sure you have sudo installed!
-
-Simply run the installer included with Hypatia:
+Python 2.7
+----------
+The easy way is to run the installer included with Hypatia:
 
 ```shell
-$ ./install-freebsd-py27.sh
+$ ./install-freebsd-python2.sh
 ```
 
-#### The hard way
-
-Install Python 2.7.x, pip, pygame, pillow, and pyganim.
+Otherwise you can do this:
 
 
 ```shell
 $ sudo pkg install python27 py27-pip py27-game
-```
-
-Run as a normal user:
-
-```shell
 $ pip install --user -r requirements/python2.txt .
 ```
 
-## Ubuntu
+Ubuntu
+======
 
-### Python 2.7
-
-#### The Easy Way
-
+Python 2.7
+----------
 Simply run the installer included with Hypatia:
 
 ```shell
 $ ./install-ubuntu-py27.sh
 ```
 
-#### The hard way
+Or:
 
-Install pygame, pip, pyganim, and pillow.
 
 ```shell
 $ sudo apt-get install python-pygame python-pip
-```
-
-```shell
 $ pip install --user -r requirements/python2.txt .
 ```
 
