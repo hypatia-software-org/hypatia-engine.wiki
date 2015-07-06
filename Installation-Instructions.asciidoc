@@ -1,21 +1,38 @@
+== Windows + Nonprogrammer
+
 Windows users can simply download link:https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip[] if they don't wish to do any programming.
 
-== Note for ALL platforms
+== Simple Overview for ALL platforms
 
-The easiest way to install Hypatia is to just use +pip install hypatia_engine+, however it may not me as current as the other methods.
+The easiest thing to do is just get the latest stable release by using +pip install hypatia_engine+.
 
-  * The newer, fresher link:https://github.com/lillian-lemmer/hypatia/archive/develop.zip[develop.zip]
-  * The older, stabler link:https://github.com/lillian-lemmer/hypatia/archive/master.zip[master.zip]
+To install from the GitHub repo:
 
-== Specific Platform Instructions
+  - +git clone https://github.com/lillian-lemmer/hypatia.git+
+  - +cd hypatia+
 
-More specific per-platform installation notes and details:
+I recommend you +git checkout develop+ to switch to the develop branch. Pull requests branch from +develop+.
+
+Now the next step depends on your Python version:
+
+  - *Python 3*: +pip install -r requirements/base.txt .+
+  - *Python 2*: +pip install -r requirements/python2.txt .+
+
+If you want to test the source please use (in addition to above):
+
+  - +pip install -r requirements/testing.txt+
+
+Oh, and don't forget you'll need to manually install +pygame+:
 
   * link:#freebsd[Installing on FreeBSD]
   * link:#ubuntu[Installing on Ubuntu]
   * link:#linuxmint[Installing on Linuxmint]
   * link:Installation-Windows[Installing on Windows]
-  
+
+== Specific Platform Instructions
+
+More specific per-platform installation notes and details:
+
 == FreeBSD
 
 Tested on FreeBSD 10.1-RELEASE.
