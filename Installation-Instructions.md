@@ -17,7 +17,7 @@ To install from the GitHub repo:
 1. `git clone https://github.com/lillian-lemmer/hypatia.git`
 2. `cd hypatia`
 
-I recommend you +git checkout develop+ to switch to the develop branch. Pull requests branch from +develop+.
+I recommend you `git checkout develop` to switch to the develop branch. Pull requests branch from `develop`.
 
 Now the next step depends on your Python version:
 
