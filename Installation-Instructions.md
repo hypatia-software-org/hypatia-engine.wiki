@@ -33,7 +33,7 @@ Oh, and don't forget you'll need to manually install `pygame`:
   * [Installing Pygame on FreeBSD](#freebsd)
   * [Installing Pygame on Ubuntu](#ubuntu)
   * [Installing on Linuxmint])#linuxmint)
-  * [[Installation-Windows|Installing Pygame on Windows]]
+  * [[Installing Pygame on Windows|Installation-Windows]]
 
 # Installing Pygame
 
