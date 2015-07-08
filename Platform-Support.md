@@ -1,10 +1,10 @@
-== Purpose
+## Purpose
 
 This page describes the priority of development for various platforms, as well as which platforms are tested/supported in general.
 
-You may want to check: link:Installation-Instructions[].
+You may want to check: [[Installation-Instructions]].
 
-== Supported Platforms
+## Supported Platforms
 
 Although Hypatia is a cross-platform project (Windows, Mac, Linux, BSD), it puts FreeBSD development first. Hypatia tries to support as many platforms as possible. It should work in just about any operating system where Python and Pygame are available. This more-so talks about what is _specifically_ supported and tested.
 
@@ -12,18 +12,13 @@ FreeBSD is the developer's primary operating system.
 
 Operating system support (in order of priority):
 
-  . FreeBSD
-  . OpenBSD
+  . BSD
+    . FreeBSD
+    . OpenBSD
+    . NetBSD
   . Linux
+    . Debian
+    . Ubuntu
   . Windows
   . Mac
   . Android (not actually supported YET)
-
-Here are some operating systems which have been tested with Hypatia (at some point):
-
-  * Ubuntu 14.04.1 LTS (Python 2)
-  * Elementary OS (Python 2)
-  * Windows 8.1 x64 (Python 2)
-  * Linux Mint 17.1 (Python 2 and 3)
-  * FreeBSD 10.1-RELEASE-p10
-

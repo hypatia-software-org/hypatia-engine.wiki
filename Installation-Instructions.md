@@ -1,3 +1,5 @@
+See also: [[Platform-Support]].
+
 # Windows + Nonprogrammer
 
 Windows users can simply download [the current Windows standalone (.zip)](https://lillian-lemmer.github.io/hypatia/releases/hypatia-demo-windows-current.zip) if they don't wish to do any programming.
