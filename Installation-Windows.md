@@ -2,7 +2,7 @@
 
 This document is a guide for installing Hypatia on Windows.
 
-To see which versions of Windows are supported, [[Supported-Platforms]].
+To see which versions of Windows are supported, [[Platform-Support]].
 
 # Nonprogrammers
 
