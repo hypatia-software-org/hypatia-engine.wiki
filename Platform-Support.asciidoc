@@ -13,6 +13,7 @@ FreeBSD is the developer's primary operating system.
 Operating system support (in order of priority):
 
   . FreeBSD
+  . OpenBSD
   . Linux
   . Windows
   . Mac
