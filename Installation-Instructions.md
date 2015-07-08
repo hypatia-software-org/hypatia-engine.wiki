@@ -26,12 +26,12 @@ Now the next step depends on your Python version:
 
 If you want to test the source please use (in addition to above):
 
-4. `pip install -r requirements/testing.txt`
+  4. `pip install -r requirements/testing.txt`
 
 Oh, and don't forget you'll need to manually install `pygame`, so checkout these platform-specific installation notes:
 
   * [[Installing Hypatia on FreeBSD|Installation-FreeBSD]]
   * [[Installing Hypatia on OpenBSD|Installation-OpenBSD]]
   * [[Installing Hypatia on Ubuntu|Installation-Ubuntu]]
-  * [[Installing on Linuxmint|Installation-Linuxmint]]
-  * [[Installing Pygame on Windows|Installation-Windows]]
+  * [[Installing Hypatia on Linuxmint|Installation-Linuxmint]]
+  * [[Installing Hypatia on Windows|Installation-Windows]]
