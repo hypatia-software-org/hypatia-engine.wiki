@@ -14,124 +14,24 @@ The easiest thing to do is just get the latest stable release by using `pip inst
 
 To install from the GitHub repo:
 
-1. `git clone https://github.com/lillian-lemmer/hypatia.git`
-2. `cd hypatia`
+  1. `git clone https://github.com/lillian-lemmer/hypatia.git`
+  2. `cd hypatia`
 
 I recommend you `git checkout develop` to switch to the develop branch. Pull requests branch from `develop`.
 
 Now the next step depends on your Python version:
 
-3. *Python 3*: `pip install -r requirements/base.txt .`
-3. *Python 2*: `pip install -r requirements/python2.txt .`
+  3. *Python 3*: `pip install -r requirements/base.txt .`
+  3. *Python 2*: `pip install -r requirements/python2.txt .`
 
 If you want to test the source please use (in addition to above):
 
 4. `pip install -r requirements/testing.txt`
 
-Oh, and don't forget you'll need to manually install `pygame`:
+Oh, and don't forget you'll need to manually install `pygame`, so checkout these platform-specific installation notes:
 
-  * [Installing Pygame on FreeBSD](#freebsd)
-  * [Installing Pygame on Ubuntu](#ubuntu)
-  * [Installing on Linuxmint](#linuxmint)
+  * [[Installing Hypatia on FreeBSD|Installation-FreeBSD]]
+  * [Installing Hypatia on OpenBSD|Installation-OpenBSD]]
+  * [Installing Hypatia on Ubuntu|Installation-Ubuntu]]
+  * [Installing on Linuxmint|Installation-Linuxmint]]
   * [[Installing Pygame on Windows|Installation-Windows]]
-
-# Installing Pygame
-
-More specific per-platform installation notes and details:
-
-## FreeBSD
-
-Tested on FreeBSD 10.1-RELEASE.
-
-### Python 2.7
-
-The easy way is to run the installer included with Hypatia:
-
-```shell
-$ ./install-freebsd-python2.sh
-```
-
-Otherwise you can do this:
-
-
-```shell
-$ sudo pkg install python27 py27-pip py27-game
-$ pip install --user -r requirements/python2.txt .
-```
-
-## Ubuntu
-
-### Python 2.7
-
-Simply run the installer included with Hypatia:
-
-```shell
-$ ./install-ubuntu-py27.sh
-```
-
-Or:
-
-
-```shell
-$ sudo apt-get install python-pygame python-pip
-$ pip install --user -r requirements/python2.txt .
-```
-
-## Linuxmint
-
-### Python 2.7
-
-#### The Easy Way
-
-Simply run the installer included with Hypatia:
-
-```shell
-$ ./install-linuxmint-py27.sh
-```
-
-#### The hard way
-
-Install pygame, pyganim, PIL
-
-```shell
-$ sudo apt-get install python-pygame
-```
-
-```shell
-$ pip install --user -r requirements/python2.txt .
-```
-
-### Python 3.4
-
-#### The Easy Way
-
-Simply run the installer included with Hypatia:
-
-```shell
-$ ./install-linuxmint-python3.sh
-```
-
-#### The hard way
-
-Save the following script as `install.sh`, then `chmod +x install.sh` and `sudo ./install`.
-
-This shell script installs all of the dependencies required:
-
-```shell
-# install depends
-sudo apt-get install python3-pip python3-dev libsdl1.2-dev\
-     libsdl-image1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev\
-     libsdl-gfx1.2-dev libsdl-net1.2-dev libsdl-image1.2-dev\
-     libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsmpeg-dev\
-     libsdl1.2-dev libportmidi-dev libswscale-dev libavformat-dev\
-     libavcodec-dev libsdl-sge-dev libsdl-sound1.2-dev\
-     libportmidi-dev libsmpeg-dev
-pip3 install --user Image pyganim
-
-# compile pygame
-hg clone https://bitbucket.org/pygame/pygame
-cd pygame
-python3 setup.py build
-cd ..
-pip3 install --user -r requirements/python3.txt .
-```
