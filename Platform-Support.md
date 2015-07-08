@@ -12,13 +12,13 @@ FreeBSD is the developer's primary operating system.
 
 Operating system support (in order of priority):
 
-  . BSD
-    . FreeBSD
-    . OpenBSD
-    . NetBSD
-  . Linux
-    . Debian
-    . Ubuntu
-  . Windows
-  . Mac
-  . Android (not actually supported YET)
+  1. BSD
+   1. FreeBSD
+   2. OpenBSD
+   3. NetBSD
+  2. Linux
+   1. Debian
+   2. Ubuntu
+  3. Windows
+  4. Mac
+  5. Android (not actually supported YET)
