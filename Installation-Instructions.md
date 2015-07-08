@@ -31,7 +31,7 @@ If you want to test the source please use (in addition to above):
 Oh, and don't forget you'll need to manually install `pygame`, so checkout these platform-specific installation notes:
 
   * [[Installing Hypatia on FreeBSD|Installation-FreeBSD]]
-  * [Installing Hypatia on OpenBSD|Installation-OpenBSD]]
-  * [Installing Hypatia on Ubuntu|Installation-Ubuntu]]
-  * [Installing on Linuxmint|Installation-Linuxmint]]
+  * [[Installing Hypatia on OpenBSD|Installation-OpenBSD]]
+  * [[Installing Hypatia on Ubuntu|Installation-Ubuntu]]
+  * [[Installing on Linuxmint|Installation-Linuxmint]]
   * [[Installing Pygame on Windows|Installation-Windows]]
