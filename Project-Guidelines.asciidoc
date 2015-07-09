@@ -146,7 +146,7 @@ Our doctests are verified by Travis CI. You can avoid embarassment by running th
 
 == Testing/py.test/tests
 
-The +test.sh+ should be sufficient.
+The +test.sh+ should be sufficient. Ensure that py.test is in your $PATH for +test.sh+ to run properly.
 
 === Creating tests
 * Hypatia uses pytest for automated testing. See the [[Installation-Instructions|Installation-Instructions]] on how to setup your install for testing
