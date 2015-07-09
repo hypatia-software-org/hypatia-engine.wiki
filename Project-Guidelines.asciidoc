@@ -150,7 +150,7 @@ The +test.sh+ should be sufficient. Ensure that py.test is in your $PATH for +te
 
 === Creating tests
 * Hypatia uses pytest for automated testing. See the [[Installation-Instructions|Installation-Instructions]] on how to setup your install for testing
-* Reference tests/test_tiles.py for an example on how to structure your tests. See [official pytest usage examples](http://pytest.org/latest/example/) for more generic samples.
+* Reference +tests/test_tiles.py+ for an example on how to structure your tests. See [official pytest usage examples](http://pytest.org/latest/example/) for more generic samples.
     * avoid creating classes in your tests
     * The following try/except block is needed:
 ```
