@@ -153,6 +153,7 @@ The +test.sh+ should be sufficient.
 * Reference tests/test_tiles.py for an example on how to structure your tests. See [official pytest usage examples](http://pytest.org/latest/example/) for more generic samples.
     * avoid creating classes in your tests
     * The following try/except block is needed:
+
         try:
             os.chdir('demo')
         except OSError:
