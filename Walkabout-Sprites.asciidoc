@@ -6,28 +6,28 @@ Any character consists of many actions. Let's consider a sprite where you can ei
 
 This means you'd need four GIF animations for each direction you walk in:
 
-  * walk_up.gif
-  * walk_right.gif
-  * walk_down.gif
-  * walk_left.gif
+  * walk_north.gif
+  * walk_east.gif
+  * walk_south.gif
+  * walk_west.gif
 
 You'd also need four GIF animations for each direction you can run in:
 
-  * run_up.gif
-  * run_right.gif
-  * run_down.gif
-  * run_left.gif
+  * run_north.gif
+  * run_east.gif
+  * run_south.gif
+  * run_west.gif
 
 The reality is, you can have sprites for any arbitrary direction or action, e.g., _fly_upward.gif_. Just be aware that as of the time of this document, the only methods that work out-of-box are:
 
-  * walk_up.gif
-  * walk_right.gif
-  * walk_down.gif
-  * walk_left.gif
-  * stand_up.gif
-  * stand_right.gif
-  * stand_down.gif
-  * stand_left.gif
+  * walk_north.gif
+  * walk_east.gif
+  * walk_south.gif
+  * walk_west.gif
+  * stand_north.gif
+  * stand_east.gif
+  * stand_south.gif
+  * stand_west.gif
 
 === What if I just want to use one image?
 
@@ -35,12 +35,12 @@ You can just use one file named +only.gif+!
 
 == What are AnchorPoints and AnchorGroups?
 
-Any GIF animation sprite requires a corresponding +ini+ file. This means +walk_up.gif+ must have a corresponding +walk_up.ini+.
+Any GIF animation sprite requires a corresponding +ini+ file. This means +walk_north.gif+ must have a corresponding +walk_north.ini+.
 
-You define anchor points in an +ini+ file, anchor points are (x, y) pixel coordinates of where to pin objects to. Remember: topmost and leftmost are 0!
+You define anchor points in an +ini+ file, anchor points are (x, y) pixel coordinates of where to pin objects to. Remember: topmost and westmost are 0!
 
 [source,ini]
-.walk_up.ini
+.walk_north.ini
 ----
 [head_anchor]
 0=0,2
