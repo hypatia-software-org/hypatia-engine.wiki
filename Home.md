@@ -1,4 +1,4 @@
-![Hypatia](https://lillian-lemmer.github.io/hypatia/media/logos/logo-transparent-300x59.png)
+![Hypatia](https://raw.githubusercontent.com/lillian-lemmer/hypatia/master/media/logos/logotype-blacktext-transparentbg.png)
 
 This is the home page of the Hypatia wiki.
 
