@@ -1,14 +1,14 @@
-== What is tilemap.txt
+## What is tilemap.txt
 
-Every _scene_ contains a _tilemap.txt_. This file tells Hypatia how to draw the map, using tiles from a Tilesheets[tilesheet]. The default example scene +tilemap.txt+ is located at: +resources/scenes/debug/tilemap.txt+.
+Every _scene_ contains a `tilemap.txt`. This file tells Hypatia how to draw the map, using tiles from a [[tilesheet|Tilesheets]]. The default example scene `tilemap.txt` is located at: `resources/scenes/debug/tilemap.txt`.
 
-+tilemap.txt+ is an ASCII art representation of a _tile map_.
+`tilemap.txt` is an ASCII art representation of a _tile map_.
 
-== Creating a tilemap.txt
+## Creating a tilemap.txt
 
-Here's the +tilemap.txt+ from the scene included in the demo.
+Here's the `tilemap.txt` from the scene included in the demo.
 
-----
+```
 debug
 11 11 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13 13
 13 11 11 11 11 12 13 13 11 11 11 11 13 13 13 13 13 13 11 11 11 11 11 13 13 13
@@ -49,11 +49,10 @@ debug
 -1 -1 -1 -1 -1 -1 38 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
-----
+```
 
-The number references the tile number from its respective tilesheet. However, +-1+ refers to air, i.e., _nothing_. To understand this concept in greater detail, please read the wiki's link:Tilesheets[guide on creating and understanding tilesheets].
+The number references the tile number from its respective tilesheet. However, `-1` refers to air, i.e., _nothing_. To understand this concept in greater detail, please read the wiki's [[guide on creating and understanding tilesheets|Tilesheets]].
 
-The first line of a +tilemap.txt+ is the link:Tilesheets[tilesheet] to use.
+The first line of a `tilemap.txt` is the [[tilesheet|Tilesheets]] to use.
 
 You can have any arbitrary number of layers. The above example shows a map with two layers.
-
