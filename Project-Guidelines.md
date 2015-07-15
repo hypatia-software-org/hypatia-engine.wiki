@@ -10,8 +10,9 @@ I (try to) use this git branching model: [A Successful git Branching Model](http
 
 ## Marketing, Branding
 
-  * The official brand color of Hypatia is `#FF358B`, taken from [this particular color scheme on adobe color](https://color.adobe.com/oddend-color-theme-2181/edit/?copy#true&base#0&rule#Custom&selected#2&name#Copy%20of%20oddend&mode#rgb&rgbvalues#0.001,0.001,0.001,0.2,0.2,0.2,1,0.207843,0.545098,0.00392157,0.690196,0.941176,0.682353,0.933333,0&swatchOrder#0,1,2,3,4)
+  * The official brand color of Hypatia is `#333333`
   * Use the brand color whenever possible
+  * Use the official logos, icons whenever possible from [master tree `media/` directory](https://github.com/lillian-lemmer/hypatia/tree/master/media)
 
 ## Documents, Documentation
 
