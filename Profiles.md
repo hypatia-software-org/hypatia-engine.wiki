@@ -43,3 +43,4 @@ This excludes methods of supporting Hypatia financially, which can be found on t
   * [Amazon Wishlist](http://amzn.com/w/NKBZ0CX162S9)
   * _lillian_ on Freenode
   * Email: lillian.lynn.lemmer@gmail.com
+  * [PixelJoint](http://www.pixeljoint.com/p/66368.htm)
