@@ -128,6 +128,7 @@ Hypatia is strictest about _docstrings_. The docstring convention used is the Go
 
   * [Example Google docstrings](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
   * [The official spec from Google](http://google.github.io/styleguide/pyguide.html)
+  * Use FOUR spaces to indent things in docstrings, NOT two!
   * We use Sphinx to generate our API docs, for more info see `sphinx-source/readme.asciidoc`.
   * Napoleon is a Sphinx module we use which parses Google-style docstrings. It'd be a good idea to read [the official Napoleon/Google docstring docs](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/).
   * [Fancier usage example](http://gki.informatik.uni-freiburg.de/teaching/ws1415/info1/docs/example.py)
